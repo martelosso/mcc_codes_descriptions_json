@@ -1,0 +1,4572 @@
+[
+  {
+    "mcc": "0742",
+    "short_description": "veterinary_services",
+    "full_description": "Veterinary Services"
+  },
+  {
+    "mcc": "0763",
+    "short_description": "agricultural_cooperatives",
+    "full_description": "Agricultural Cooperatives"
+  },
+  {
+    "mcc": "0780",
+    "short_description": "horticultural_landscaping_services",
+    "full_description": "Horticultural and Landscaping Services"
+  },
+  {
+    "mcc": "1520",
+    "short_description": "general_contractors_residential",
+    "full_description": "General Contractors\u2013Residential and Commercial"
+  },
+  {
+    "mcc": "1711",
+    "short_description": "air_conditioning_heating",
+    "full_description": "Air Conditioning, Heating and Plumbing Contractors"
+  },
+  {
+    "mcc": "1731",
+    "short_description": "electrical_contractors",
+    "full_description": "Electrical Contractors"
+  },
+  {
+    "mcc": "1740",
+    "short_description": "insulation_masonry_plastering",
+    "full_description": "Insulation, Masonry, Plastering, Stonework and Tile Setting Contractors"
+  },
+  {
+    "mcc": "1750",
+    "short_description": "carpentry_contractors",
+    "full_description": "Carpentry Contractors"
+  },
+  {
+    "mcc": "1761",
+    "short_description": "roofing_siding_sheet",
+    "full_description": "Roofing and Siding, Sheet Metal Work Contractors"
+  },
+  {
+    "mcc": "1771",
+    "short_description": "concrete_work_contractors",
+    "full_description": "Concrete Work Contractors"
+  },
+  {
+    "mcc": "1799",
+    "short_description": "contractors_special_trade",
+    "full_description": "Contractors, Special Trade Contractors\u2013not elsewhere classified"
+  },
+  {
+    "mcc": "2741",
+    "short_description": "miscellaneous_publishing_printing",
+    "full_description": "Miscellaneous Publishing and Printing"
+  },
+  {
+    "mcc": "2791",
+    "short_description": "typesetting_plate_making",
+    "full_description": "Typesetting, Plate Making and Related Services"
+  },
+  {
+    "mcc": "2842",
+    "short_description": "sanitation_polishing_specialty",
+    "full_description": "Sanitation, Polishing and Specialty Cleaning Preparations"
+  },
+  {
+    "mcc": "4011",
+    "short_description": "railroads_freight",
+    "full_description": "Railroads\u2013Freight"
+  },
+  {
+    "mcc": "4111",
+    "short_description": "transportation_suburban_local",
+    "full_description": "Transportation\u2013Suburban and Local Commuter Passenger, including Ferries"
+  },
+  {
+    "mcc": "4112",
+    "short_description": "passenger_railways",
+    "full_description": "Passenger Railways"
+  },
+  {
+    "mcc": "4119",
+    "short_description": "ambulance_services",
+    "full_description": "Ambulance Services"
+  },
+  {
+    "mcc": "4121",
+    "short_description": "taxicabs_limousines",
+    "full_description": "Taxicabs and Limousines"
+  },
+  {
+    "mcc": "4131",
+    "short_description": "bus_lines",
+    "full_description": "Bus Lines"
+  },
+  {
+    "mcc": "4214",
+    "short_description": "motor_freight_carriers",
+    "full_description": "Motor Freight Carriers,Trucking\u2013Local_Long Distance, Moving and Storage Companies, Local Delivery"
+  },
+  {
+    "mcc": "4215",
+    "short_description": "courier_services_air",
+    "full_description": "Courier Services\u2013Air and Ground, Freight Forwarders"
+  },
+  {
+    "mcc": "4225",
+    "short_description": "public_warehousing_farm",
+    "full_description": "Public Warehousing\u2013Farm Products, Refrigerated Goods, Household Goods Storage"
+  },
+  {
+    "mcc": "4411",
+    "short_description": "cruise_lines",
+    "full_description": "Cruise Lines"
+  },
+  {
+    "mcc": "4457",
+    "short_description": "boat_leases_boat",
+    "full_description": "Boat Leases and Boat Rentals"
+  },
+  {
+    "mcc": "4468",
+    "short_description": "marinas_marine_service_supplies",
+    "full_description": "Marinas, Marine Service_Supplies"
+  },
+  {
+    "mcc": "4511",
+    "short_description": "air_carriers_airlines",
+    "full_description": "Air Carriers, Airlines\u2013not elsewhere classified"
+  },
+  {
+    "mcc": "4582",
+    "short_description": "airports_airport_terminals",
+    "full_description": "Airports, Airport Terminals, Flying Fields"
+  },
+  {
+    "mcc": "4722",
+    "short_description": "travel_agencies_tour",
+    "full_description": "Travel Agencies and Tour Operators"
+  },
+  {
+    "mcc": "4723",
+    "short_description": "package_tour_operators",
+    "full_description": "Package Tour Operators (Germany Only)"
+  },
+  {
+    "mcc": "4761",
+    "short_description": "telemarketing_travel_related",
+    "full_description": "Telemarketing of Travel Related Services and Vitamins"
+  },
+  {
+    "mcc": "4784",
+    "short_description": "bridge_road_fees",
+    "full_description": "Bridge and Road Fees, Tolls"
+  },
+  {
+    "mcc": "4789",
+    "short_description": "transportation_services_elsewhere",
+    "full_description": "Transportation Services Not Elsewhere Classified"
+  },
+  {
+    "mcc": "4812",
+    "short_description": "telecommunication_equipment_including",
+    "full_description": "Telecommunication Equipment Including Telephone Sales"
+  },
+  {
+    "mcc": "4813",
+    "short_description": "key_entry_telecom",
+    "full_description": "Key-Entry Telecom Merchant providing single local and long-distance phone calls using a central access number in a non-face-to-face environment using key entry"
+  },
+  {
+    "mcc": "4814",
+    "short_description": "telecommunication_services_including",
+    "full_description": "Telecommunication Services including but not limited to prepaid phone services and recurring phone services"
+  },
+  {
+    "mcc": "4816",
+    "short_description": "computer_network_information_services",
+    "full_description": "Computer Network_Information Services"
+  },
+  {
+    "mcc": "4821",
+    "short_description": "telegraph_services",
+    "full_description": "Telegraph Services"
+  },
+  {
+    "mcc": "4829",
+    "short_description": "wire_transfer_money",
+    "full_description": "Wire Transfer Money Orders Money Transfer"
+  },
+  {
+    "mcc": "4899",
+    "short_description": "cable_satellite_other",
+    "full_description": "Cable, Satellite, and Other Pay Television and Radio Services"
+  },
+  {
+    "mcc": "4900",
+    "short_description": "utilities_electric_gas",
+    "full_description": "Utilities\u2013Electric, Gas, Heating Oil, Sanitary, Water"
+  },
+  {
+    "mcc": "5013",
+    "short_description": "motor_vehicle_supplies",
+    "full_description": "Motor Vehicle Supplies and New Parts"
+  },
+  {
+    "mcc": "5021",
+    "short_description": "office_commercial_furniture",
+    "full_description": "Office and Commercial Furniture"
+  },
+  {
+    "mcc": "5039",
+    "short_description": "construction_materials_elsewhere",
+    "full_description": "Construction Materials Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5044",
+    "short_description": "office_photographic_photocopy",
+    "full_description": "Office, Photographic, Photocopy and Microfilm Equipment"
+  },
+  {
+    "mcc": "5045",
+    "short_description": "computers_computer_peripheral",
+    "full_description": "Computers, Computer Peripheral Equipment, Software"
+  },
+  {
+    "mcc": "5046",
+    "short_description": "commercial_equipment_elsewhere",
+    "full_description": "Commercial Equipment Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5047",
+    "short_description": "dental_laboratory_medical_ophthalmic_hospital_equipment",
+    "full_description": "Dental_Laboratory_Medical_Ophthalmic Hospital Equipment and Supplies"
+  },
+  {
+    "mcc": "5051",
+    "short_description": "metal_service_centers",
+    "full_description": "Metal Service Centers and Offices"
+  },
+  {
+    "mcc": "5065",
+    "short_description": "electrical_parts_equipment",
+    "full_description": "Electrical Parts and Equipment"
+  },
+  {
+    "mcc": "5072",
+    "short_description": "hardware_equipment_supplies",
+    "full_description": "Hardware Equipment and Supplies"
+  },
+  {
+    "mcc": "5074",
+    "short_description": "plumbing_heating_equipment",
+    "full_description": "Plumbing and Heating Equipment"
+  },
+  {
+    "mcc": "5085",
+    "short_description": "industrial_supplies_elsewhere",
+    "full_description": "Industrial Supplies Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5094",
+    "short_description": "precious_stones_metals",
+    "full_description": "Precious Stones and Metals, Watches and Jewelry"
+  },
+  {
+    "mcc": "5099",
+    "short_description": "durable_goods_elsewhere",
+    "full_description": "Durable Goods Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5111",
+    "short_description": "stationery_office_supplies",
+    "full_description": "Stationery, Office Supplies, Printing and Writing Paper"
+  },
+  {
+    "mcc": "5122",
+    "short_description": "drugs_drug_proprietors",
+    "full_description": "Drugs, Drug Proprietors and Druggists Sundries"
+  },
+  {
+    "mcc": "5131",
+    "short_description": "piece_goods_notions",
+    "full_description": "Piece Goods, Notions, and Other Dry Goods"
+  },
+  {
+    "mcc": "5137",
+    "short_description": "men's_women's_children's",
+    "full_description": "Men's, Women's and Children's Uniforms and Commercial Clothing"
+  },
+  {
+    "mcc": "5139",
+    "short_description": "commercial_footware",
+    "full_description": "Commercial Footware"
+  },
+  {
+    "mcc": "5169",
+    "short_description": "chemicals_allied_products",
+    "full_description": "Chemicals and Allied Products Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5172",
+    "short_description": "petroleum_petroleum_products",
+    "full_description": "Petroleum and Petroleum Products"
+  },
+  {
+    "mcc": "5192",
+    "short_description": "books_periodicals_newspapers",
+    "full_description": "Books, Periodicals and Newspapers"
+  },
+  {
+    "mcc": "5193",
+    "short_description": "florists_supplies_nursery",
+    "full_description": "Florists Supplies, Nursery Stock and Flowers"
+  },
+  {
+    "mcc": "5198",
+    "short_description": "paints_varnishes_supplies",
+    "full_description": "Paints, Varnishes and Supplies"
+  },
+  {
+    "mcc": "5199",
+    "short_description": "non_durable_goods",
+    "full_description": "Non-Durable Goods Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5200",
+    "short_description": "home_supply_warehouse",
+    "full_description": "Home Supply Warehouse Stores"
+  },
+  {
+    "mcc": "5211",
+    "short_description": "building_materials_lumber",
+    "full_description": "Building Materials, Lumber Stores"
+  },
+  {
+    "mcc": "5231",
+    "short_description": "glass_paint_wallpaper",
+    "full_description": "Glass, Paint, Wallpaper Stores"
+  },
+  {
+    "mcc": "5251",
+    "short_description": "hardware_stores",
+    "full_description": "Hardware Stores"
+  },
+  {
+    "mcc": "5261",
+    "short_description": "lawn_garden_supply",
+    "full_description": "Lawn and Garden Supply Stores"
+  },
+  {
+    "mcc": "5271",
+    "short_description": "mobile_home_dealers",
+    "full_description": "Mobile Home Dealers"
+  },
+  {
+    "mcc": "5299",
+    "short_description": "warehouse_club_gas",
+    "full_description": "Warehouse Club Gas"
+  },
+  {
+    "mcc": "5300",
+    "short_description": "wholesale_clubs",
+    "full_description": "Wholesale Clubs"
+  },
+  {
+    "mcc": "5309",
+    "short_description": "duty_free_stores",
+    "full_description": "Duty Free Stores"
+  },
+  {
+    "mcc": "5310",
+    "short_description": "discount_stores",
+    "full_description": "Discount Stores"
+  },
+  {
+    "mcc": "5311",
+    "short_description": "department_stores",
+    "full_description": "Department Stores"
+  },
+  {
+    "mcc": "5331",
+    "short_description": "variety_stores",
+    "full_description": "Variety Stores"
+  },
+  {
+    "mcc": "5399",
+    "short_description": "miscellaneous_general_merchandise",
+    "full_description": "Miscellaneous General Merchandise Stores"
+  },
+  {
+    "mcc": "5411",
+    "short_description": "grocery_stores_supermarkets",
+    "full_description": "Grocery Stores, Supermarkets"
+  },
+  {
+    "mcc": "5422",
+    "short_description": "freezer_locker_meat",
+    "full_description": "Freezer and Locker Meat Provisioners"
+  },
+  {
+    "mcc": "5441",
+    "short_description": "candy_nut_confectionery",
+    "full_description": "Candy, Nut and Confectionery Stores"
+  },
+  {
+    "mcc": "5451",
+    "short_description": "dairy_products_stores",
+    "full_description": "Dairy Products Stores"
+  },
+  {
+    "mcc": "5462",
+    "short_description": "bakeries",
+    "full_description": "Bakeries"
+  },
+  {
+    "mcc": "5499",
+    "short_description": "miscellaneous_food_stores",
+    "full_description": "Miscellaneous Food Stores\u2013Convenience Stores, Markets, Specialty Stores, and Vending Machines"
+  },
+  {
+    "mcc": "5511",
+    "short_description": "automobile_truck_dealers",
+    "full_description": "Automobile and Truck Dealers\u2013Sales, Service, Repairs, Parts and Leasing"
+  },
+  {
+    "mcc": "5521",
+    "short_description": "automobile_truck_dealers",
+    "full_description": "Automobile and Truck Dealers\u2013(Used Only)\u2013Sales"
+  },
+  {
+    "mcc": "5532",
+    "short_description": "automotive_tire_stores",
+    "full_description": "Automotive Tire Stores"
+  },
+  {
+    "mcc": "5533",
+    "short_description": "automotive_parts_accessories",
+    "full_description": "Automotive Parts and Accessories Stores"
+  },
+  {
+    "mcc": "5541",
+    "short_description": "service_stations_without",
+    "full_description": "Service Stations (With or Without Ancillary Services)"
+  },
+  {
+    "mcc": "5542",
+    "short_description": "fuel_dispenser_automated",
+    "full_description": "Fuel Dispenser, Automated"
+  },
+  {
+    "mcc": "5551",
+    "short_description": "boat_dealers",
+    "full_description": "Boat Dealers"
+  },
+  {
+    "mcc": "5561",
+    "short_description": "camper_dealers_recreational",
+    "full_description": "Camper Dealers, Recreational and Utility Trailers"
+  },
+  {
+    "mcc": "5571",
+    "short_description": "motorcycle_shops_dealers",
+    "full_description": "Motorcycle Shops and Dealers"
+  },
+  {
+    "mcc": "5592",
+    "short_description": "motor_home_dealers",
+    "full_description": "Motor Home Dealers"
+  },
+  {
+    "mcc": "5598",
+    "short_description": "snowmobile_dealers",
+    "full_description": "Snowmobile Dealers"
+  },
+  {
+    "mcc": "5599",
+    "short_description": "miscellaneous_automotive_aircraft",
+    "full_description": "Miscellaneous Automotive, Aircraft, and Farm Equipment Dealers\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5611",
+    "short_description": "men's_boys'_clothing",
+    "full_description": "Men's and Boys' Clothing and Accessories Stores"
+  },
+  {
+    "mcc": "5621",
+    "short_description": "women's_ready_wear",
+    "full_description": "Women's Ready to Wear Stores"
+  },
+  {
+    "mcc": "5631",
+    "short_description": "women's_accessory_specialty",
+    "full_description": "Women's Accessory and Specialty Stores"
+  },
+  {
+    "mcc": "5641",
+    "short_description": "children's_infants'_wear",
+    "full_description": "Children's and Infants' Wear Stores"
+  },
+  {
+    "mcc": "5651",
+    "short_description": "family_clothing_stores",
+    "full_description": "Family Clothing Stores"
+  },
+  {
+    "mcc": "5655",
+    "short_description": "sports_apparel_riding",
+    "full_description": "Sports Apparel, and Riding Apparel Stores"
+  },
+  {
+    "mcc": "5661",
+    "short_description": "shoe_stores",
+    "full_description": "Shoe Stores"
+  },
+  {
+    "mcc": "5681",
+    "short_description": "furriers_fur_shops",
+    "full_description": "Furriers and Fur Shops"
+  },
+  {
+    "mcc": "5691",
+    "short_description": "men's_women's_clothing",
+    "full_description": "Men's and Women's Clothing Stores"
+  },
+  {
+    "mcc": "5697",
+    "short_description": "alterations_mending_seamstresses",
+    "full_description": "Alterations, Mending, Seamstresses, Tailors"
+  },
+  {
+    "mcc": "5698",
+    "short_description": "wig_toupee_shops",
+    "full_description": "Wig and Toupee Shops"
+  },
+  {
+    "mcc": "5699",
+    "short_description": "accessory_apparel_stores",
+    "full_description": "Accessory and Apparel Stores\u2013Miscellaneous"
+  },
+  {
+    "mcc": "5712",
+    "short_description": "equipment_furniture_home",
+    "full_description": "Equipment, Furniture and Home Furnishings Stores (except Appliances)"
+  },
+  {
+    "mcc": "5713",
+    "short_description": "floor_covering_stores",
+    "full_description": "Floor Covering Stores"
+  },
+  {
+    "mcc": "5714",
+    "short_description": "drapery_upholstery_window",
+    "full_description": "Drapery, Upholstery and Window Coverings Stores"
+  },
+  {
+    "mcc": "5718",
+    "short_description": "fireplace_fireplace_screens",
+    "full_description": "Fireplace, Fireplace Screens and Accessories Stores"
+  },
+  {
+    "mcc": "5719",
+    "short_description": "miscellaneous_house_furnishing",
+    "full_description": "Miscellaneous House Furnishing Specialty Shops"
+  },
+  {
+    "mcc": "5722",
+    "short_description": "household_appliance_stores",
+    "full_description": "Household Appliance Stores"
+  },
+  {
+    "mcc": "5732",
+    "short_description": "electronics_sales",
+    "full_description": "Electronics Sales"
+  },
+  {
+    "mcc": "5733",
+    "short_description": "music_stores_musical",
+    "full_description": "Music Stores\u2013Musical Instruments, Pianos and Sheet Music"
+  },
+  {
+    "mcc": "5734",
+    "short_description": "computer_software_stores",
+    "full_description": "Computer Software Stores"
+  },
+  {
+    "mcc": "5735",
+    "short_description": "record_shops",
+    "full_description": "Record Shops"
+  },
+  {
+    "mcc": "5811",
+    "short_description": "caterers",
+    "full_description": "Caterers"
+  },
+  {
+    "mcc": "5812",
+    "short_description": "eating_places_restaurants",
+    "full_description": "Eating Places and Restaurants"
+  },
+  {
+    "mcc": "5813",
+    "short_description": "bars_cocktail_lounges",
+    "full_description": "Bars, Cocktail Lounges, Discotheques, Nightclubs and Taverns\u2013Drinking Places (Alcoholic Beverages)"
+  },
+  {
+    "mcc": "5814",
+    "short_description": "fast_food_restaurants",
+    "full_description": "Fast Food Restaurants"
+  },
+  {
+    "mcc": "5815",
+    "short_description": "digital_goods:_books",
+    "full_description": "Digital Goods: Books, Movies, Music"
+  },
+  {
+    "mcc": "5816",
+    "short_description": "digital_goods:_games",
+    "full_description": "Digital Goods: Games"
+  },
+  {
+    "mcc": "5817",
+    "short_description": "digital_goods:_applications",
+    "full_description": "Digital Goods: Applications (Excludes Games)"
+  },
+  {
+    "mcc": "5818",
+    "short_description": "digital_goods:_large",
+    "full_description": "Digital Goods: Large Digital Goods Merchant Digital Goods: Multi-Category"
+  },
+  {
+    "mcc": "5912",
+    "short_description": "drug_stores_pharmacies",
+    "full_description": "Drug Stores and Pharmacies"
+  },
+  {
+    "mcc": "5921",
+    "short_description": "package_stores_beer",
+    "full_description": "Package Stores\u2013Beer, Wine and Liquor"
+  },
+  {
+    "mcc": "5931",
+    "short_description": "second_hand_stores",
+    "full_description": "Second Hand Stores, Used Merchandise Stores"
+  },
+  {
+    "mcc": "5932",
+    "short_description": "antique_shops_sales",
+    "full_description": "Antique Shops\u2013Sales, Repairs and Restoration Services"
+  },
+  {
+    "mcc": "5933",
+    "short_description": "pawn_shops",
+    "full_description": "Pawn Shops"
+  },
+  {
+    "mcc": "5935",
+    "short_description": "wrecking_salvage_yards",
+    "full_description": "Wrecking and Salvage Yards"
+  },
+  {
+    "mcc": "5937",
+    "short_description": "antique_reproduction_stores",
+    "full_description": "Antique Reproduction Stores"
+  },
+  {
+    "mcc": "5940",
+    "short_description": "bicycle_shops_sales",
+    "full_description": "Bicycle Shops\u2013Sales and Service"
+  },
+  {
+    "mcc": "5941",
+    "short_description": "sporting_goods_stores",
+    "full_description": "Sporting Goods Stores"
+  },
+  {
+    "mcc": "5942",
+    "short_description": "book_stores",
+    "full_description": "Book Stores"
+  },
+  {
+    "mcc": "5943",
+    "short_description": "office_school_supply",
+    "full_description": "Office, School Supply and Stationery Stores"
+  },
+  {
+    "mcc": "5944",
+    "short_description": "clock_jewelry_watch",
+    "full_description": "Clock, Jewelry, Watch and Silverware Stores"
+  },
+  {
+    "mcc": "5945",
+    "short_description": "game_toy_hobby",
+    "full_description": "Game, Toy and Hobby Shops"
+  },
+  {
+    "mcc": "5946",
+    "short_description": "camera_photographic_supply",
+    "full_description": "Camera and Photographic Supply Stores"
+  },
+  {
+    "mcc": "5947",
+    "short_description": "card_gift_novelty",
+    "full_description": "Card, Gift, Novelty and Souvenir Shops"
+  },
+  {
+    "mcc": "5948",
+    "short_description": "leather_goods_luggage",
+    "full_description": "Leather Goods and Luggage Stores"
+  },
+  {
+    "mcc": "5949",
+    "short_description": "fabric_needlework_piece",
+    "full_description": "Fabric, Needlework, Piece Goods and Sewing Stores"
+  },
+  {
+    "mcc": "5950",
+    "short_description": "crystal_glassware_stores",
+    "full_description": "Crystal and Glassware Stores"
+  },
+  {
+    "mcc": "5960",
+    "short_description": "direct_marketing_insurance",
+    "full_description": "Direct Marketing Insurance Services"
+  },
+  {
+    "mcc": "5961",
+    "short_description": "mail_order_houses",
+    "full_description": "Mail Order Houses Including Catalog Order Stores"
+  },
+  {
+    "mcc": "5962",
+    "short_description": "direct_marketing_travel",
+    "full_description": "Direct Marketing\u2013Travel Related Arrangement Services"
+  },
+  {
+    "mcc": "5963",
+    "short_description": "door_door_sales",
+    "full_description": "Door-to-Door Sales"
+  },
+  {
+    "mcc": "5964",
+    "short_description": "direct_marketing_catalog",
+    "full_description": "Direct Marketing\u2013Catalog Merchants"
+  },
+  {
+    "mcc": "5965",
+    "short_description": "direct_marketing_combination",
+    "full_description": "Direct Marketing\u2013Combination Catalog and Retail Merchant"
+  },
+  {
+    "mcc": "5966",
+    "short_description": "direct_marketing_outbound",
+    "full_description": "Direct Marketing\u2013Outbound Telemarketing Merchants"
+  },
+  {
+    "mcc": "5967",
+    "short_description": "direct_marketing_inbound",
+    "full_description": "Direct Marketing\u2013Inbound Telemarketing Merchants"
+  },
+  {
+    "mcc": "5968",
+    "short_description": "direct_marketing_continuity_subscription",
+    "full_description": "Direct Marketing\u2013Continuity_Subscription Merchants"
+  },
+  {
+    "mcc": "5969",
+    "short_description": "direct_marketing_other",
+    "full_description": "Direct Marketing\u2013Other Direct Marketers\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "5970",
+    "short_description": "artist_supply_stores",
+    "full_description": "Artist Supply Stores, Craft Shops"
+  },
+  {
+    "mcc": "5971",
+    "short_description": "art_dealers_galleries",
+    "full_description": "Art Dealers and Galleries"
+  },
+  {
+    "mcc": "5972",
+    "short_description": "stamp_coin_stores",
+    "full_description": "Stamp and Coin Stores\u2013Philatelic and Numismatic Supplies"
+  },
+  {
+    "mcc": "5973",
+    "short_description": "religious_goods_stores",
+    "full_description": "Religious Goods Stores"
+  },
+  {
+    "mcc": "5974",
+    "short_description": "rubber_stamp_store",
+    "full_description": "Rubber Stamp Store"
+  },
+  {
+    "mcc": "5975",
+    "short_description": "hearing_aids_sales",
+    "full_description": "Hearing Aids\u2013Sales, Service, Supply Stores"
+  },
+  {
+    "mcc": "5976",
+    "short_description": "orthopedic_goods_artificial",
+    "full_description": "Orthopedic Goods\u2013Artificial Limb Stores"
+  },
+  {
+    "mcc": "5977",
+    "short_description": "cosmetic_stores",
+    "full_description": "Cosmetic Stores"
+  },
+  {
+    "mcc": "5978",
+    "short_description": "typewriter_stores_rentals",
+    "full_description": "Typewriter Stores\u2013Rentals, Sales, Service"
+  },
+  {
+    "mcc": "5983",
+    "short_description": "fuel_dealers_coal",
+    "full_description": "Fuel Dealers\u2013Coal, Fuel Oil, Liquefied Petroleum, Wood"
+  },
+  {
+    "mcc": "5992",
+    "short_description": "florists",
+    "full_description": "Florists"
+  },
+  {
+    "mcc": "5993",
+    "short_description": "cigar_stores_stands",
+    "full_description": "Cigar Stores and Stands"
+  },
+  {
+    "mcc": "5994",
+    "short_description": "news_dealers_newsstands",
+    "full_description": "News Dealers and Newsstands"
+  },
+  {
+    "mcc": "5995",
+    "short_description": "pet_shops_pet",
+    "full_description": "Pet Shops, Pet Food and Supplies"
+  },
+  {
+    "mcc": "5996",
+    "short_description": "swimming_pools_sales",
+    "full_description": "Swimming Pools\u2013Sales and Supplies"
+  },
+  {
+    "mcc": "5997",
+    "short_description": "electric_razor_stores",
+    "full_description": "Electric Razor Stores\u2013Sales and Service"
+  },
+  {
+    "mcc": "5998",
+    "short_description": "tent_awning_shops",
+    "full_description": "Tent and Awning Shops"
+  },
+  {
+    "mcc": "5999",
+    "short_description": "miscellaneous_specialty_retail",
+    "full_description": "Miscellaneous and Specialty Retail Stores"
+  },
+  {
+    "mcc": "6010",
+    "short_description": "member_financial_institution",
+    "full_description": "Member Financial Institution\u2013Manual Cash Disbursements"
+  },
+  {
+    "mcc": "6011",
+    "short_description": "member_financial_institution",
+    "full_description": "Member Financial Institution\u2013Automated Cash Disbursements"
+  },
+  {
+    "mcc": "6012",
+    "short_description": "member_financial_institution",
+    "full_description": "Member Financial Institution\u2013Merchandise And Services"
+  },
+  {
+    "mcc": "6050",
+    "short_description": "quasi_cash_member",
+    "full_description": "Quasi Cash\u2013Member Financial Institution"
+  },
+  {
+    "mcc": "6051",
+    "short_description": "quasi_cash_merchant",
+    "full_description": "Quasi Cash\u2013Merchant"
+  },
+  {
+    "mcc": "6211",
+    "short_description": "securities_brokers_dealers",
+    "full_description": "Securities\u2013Brokers and Dealers"
+  },
+  {
+    "mcc": "6236",
+    "short_description": "aero_servicio_carabobo",
+    "full_description": "Aero Servicio Carabobo"
+  },
+  {
+    "mcc": "6300",
+    "short_description": "insurance_sales_underwriting",
+    "full_description": "Insurance Sales, Underwriting and Premiums"
+  },
+  {
+    "mcc": "6381",
+    "short_description": "insurance_premiums",
+    "full_description": "Insurance\u2013Premiums"
+  },
+  {
+    "mcc": "6513",
+    "short_description": "real_estate_agents",
+    "full_description": "Real Estate Agents and Managers\u2013Rentals"
+  },
+  {
+    "mcc": "6529",
+    "short_description": "remote_stored_value",
+    "full_description": "Remote Stored Value Load \u2014 Member Financial Institution"
+  },
+  {
+    "mcc": "6530",
+    "short_description": "remove_stored_value",
+    "full_description": "Remove Stored Value Load \u2014 Merchant"
+  },
+  {
+    "mcc": "6535",
+    "short_description": "value_purchase_member",
+    "full_description": "Value Purchase\u2013Member Financial Institution"
+  },
+  {
+    "mcc": "6536",
+    "short_description": "moneysend_intracountry",
+    "full_description": "MoneySend Intracountry"
+  },
+  {
+    "mcc": "6537",
+    "short_description": "moneysend_intercountry",
+    "full_description": "MoneySend Intercountry"
+  },
+  {
+    "mcc": "6538",
+    "short_description": "moneysend_funding",
+    "full_description": "MoneySend Funding"
+  },
+  {
+    "mcc": "6539",
+    "short_description": "funding_transaction_excluding",
+    "full_description": "Funding Transaction (Excluding MoneySend)"
+  },
+  {
+    "mcc": "6540",
+    "short_description": "poi_point_interaction",
+    "full_description": "POI (Point of Interaction) Funding Transactions (Excluding MoneySend)"
+  },
+  {
+    "mcc": "6611",
+    "short_description": "overpayments",
+    "full_description": "Overpayments"
+  },
+  {
+    "mcc": "6760",
+    "short_description": "savings_bonds",
+    "full_description": "Savings Bonds"
+  },
+  {
+    "mcc": "7011",
+    "short_description": "lodging_hotels_motels",
+    "full_description": "Lodging\u2013Hotels, Motels, Resorts\u2013not elsewhere classified"
+  },
+  {
+    "mcc": "7012",
+    "short_description": "timeshares",
+    "full_description": "Timeshares"
+  },
+  {
+    "mcc": "7032",
+    "short_description": "sporting_recreational_camps",
+    "full_description": "Sporting and Recreational Camps"
+  },
+  {
+    "mcc": "7033",
+    "short_description": "campgrounds_trailer_parks",
+    "full_description": "Campgrounds and Trailer Parks"
+  },
+  {
+    "mcc": "7210",
+    "short_description": "cleaning_garment_laundry",
+    "full_description": "Cleaning, Garment and Laundry Services"
+  },
+  {
+    "mcc": "7211",
+    "short_description": "laundry_services_family",
+    "full_description": "Laundry Services\u2013Family and Commercial"
+  },
+  {
+    "mcc": "7216",
+    "short_description": "dry_cleaners",
+    "full_description": "Dry Cleaners"
+  },
+  {
+    "mcc": "7217",
+    "short_description": "carpet_upholstery_cleaning",
+    "full_description": "Carpet and Upholstery Cleaning"
+  },
+  {
+    "mcc": "7221",
+    "short_description": "photographic_studios",
+    "full_description": "Photographic Studios"
+  },
+  {
+    "mcc": "7230",
+    "short_description": "barber_beauty_shops",
+    "full_description": "Barber and Beauty Shops"
+  },
+  {
+    "mcc": "7251",
+    "short_description": "hat_cleaning_shops",
+    "full_description": "Hat Cleaning Shops, Shoe Repair Shops, Shoe Shine Parlors"
+  },
+  {
+    "mcc": "7261",
+    "short_description": "funeral_service_crematories",
+    "full_description": "Funeral Service and Crematories"
+  },
+  {
+    "mcc": "7273",
+    "short_description": "dating_services",
+    "full_description": "Dating Services"
+  },
+  {
+    "mcc": "7276",
+    "short_description": "tax_preparation_service",
+    "full_description": "Tax Preparation Service"
+  },
+  {
+    "mcc": "7277",
+    "short_description": "debt_marriage_personal",
+    "full_description": "Debt, Marriage, Personal\u2013Counseling Services"
+  },
+  {
+    "mcc": "7278",
+    "short_description": "buying_shopping_clubs_services",
+    "full_description": "Buying_Shopping Clubs, Services"
+  },
+  {
+    "mcc": "7280",
+    "short_description": "hospital_patient_personal",
+    "full_description": "Hospital Patient-Personal Funds Withdrawal"
+  },
+  {
+    "mcc": "7295",
+    "short_description": "babysitting_services",
+    "full_description": "Babysitting Services"
+  },
+  {
+    "mcc": "7296",
+    "short_description": "clothing_rental_costumes",
+    "full_description": "Clothing Rental\u2013Costumes, Uniforms and Formal Wear"
+  },
+  {
+    "mcc": "7297",
+    "short_description": "massage_parlors",
+    "full_description": "Massage Parlors"
+  },
+  {
+    "mcc": "7298",
+    "short_description": "health_beauty_spas",
+    "full_description": "Health and Beauty Spas"
+  },
+  {
+    "mcc": "7299",
+    "short_description": "other_services_elsewhere",
+    "full_description": "Other Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "7311",
+    "short_description": "advertising_services",
+    "full_description": "Advertising Services"
+  },
+  {
+    "mcc": "7321",
+    "short_description": "consumer_credit_reporting",
+    "full_description": "Consumer Credit Reporting Agencies"
+  },
+  {
+    "mcc": "7332",
+    "short_description": "blueprinting_photocopying_services",
+    "full_description": "Blueprinting and Photocopying Services"
+  },
+  {
+    "mcc": "7333",
+    "short_description": "commercial_art_graphics",
+    "full_description": "Commercial Art, Graphics, Photography"
+  },
+  {
+    "mcc": "7338",
+    "short_description": "quick_copy_reproduction",
+    "full_description": "Quick Copy, Reproduction and Blueprinting Services"
+  },
+  {
+    "mcc": "7339",
+    "short_description": "stenographic_secretarial_support",
+    "full_description": "Stenographic and Secretarial Support Services"
+  },
+  {
+    "mcc": "7342",
+    "short_description": "exterminating_disinfecting_services",
+    "full_description": "Exterminating and Disinfecting Services"
+  },
+  {
+    "mcc": "7349",
+    "short_description": "cleaning_maintenance_janitorial",
+    "full_description": "Cleaning and Maintenance, Janitorial Services"
+  },
+  {
+    "mcc": "7361",
+    "short_description": "employment_agencies_temporary",
+    "full_description": "Employment Agencies and Temporary Help Services"
+  },
+  {
+    "mcc": "7372",
+    "short_description": "computer_programming_data",
+    "full_description": "Computer Programming, Data Processing and Integrated System Design Services"
+  },
+  {
+    "mcc": "7375",
+    "short_description": "information_retrieval_services",
+    "full_description": "Information Retrieval Services"
+  },
+  {
+    "mcc": "7379",
+    "short_description": "computer_maintenance_repair",
+    "full_description": "Computer Maintenance, Repair And Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "7392",
+    "short_description": "consulting_management_public",
+    "full_description": "Consulting, Management and Public Relations Services"
+  },
+  {
+    "mcc": "7393",
+    "short_description": "detective_agencies_protective",
+    "full_description": "Detective Agencies, Protective Agencies, Security Services including Armored Cars, Guard Dogs"
+  },
+  {
+    "mcc": "7394",
+    "short_description": "equipment_rental_leasing",
+    "full_description": "Equipment Rental and Leasing Services, Furniture Rental, Tool Rental"
+  },
+  {
+    "mcc": "7395",
+    "short_description": "photo_developing_photofinishing",
+    "full_description": "Photo Developing, Photofinishing Laboratories"
+  },
+  {
+    "mcc": "7399",
+    "short_description": "business_services_elsewhere",
+    "full_description": "Business Services Not Elsewhere Classified"
+  },
+  {
+    "mcc": "7512",
+    "short_description": "automobile_rental_agency",
+    "full_description": "Automobile Rental Agency\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "7513",
+    "short_description": "truck_rental",
+    "full_description": "Truck Rental"
+  },
+  {
+    "mcc": "7519",
+    "short_description": "motor_home_recreational",
+    "full_description": "Motor Home and Recreational Vehicle Rental"
+  },
+  {
+    "mcc": "7523",
+    "short_description": "automobile_parking_lots",
+    "full_description": "Automobile Parking Lots and Garages"
+  },
+  {
+    "mcc": "7524",
+    "short_description": "express_payment_service",
+    "full_description": "Express Payment Service Merchants\u2013Parking Lots and Garages"
+  },
+  {
+    "mcc": "7531",
+    "short_description": "automotive_body_repair",
+    "full_description": "Automotive Body Repair Shops"
+  },
+  {
+    "mcc": "7534",
+    "short_description": "tire_retreading_repair",
+    "full_description": "Tire Retreading and Repair Shops"
+  },
+  {
+    "mcc": "7535",
+    "short_description": "automotive_paint_shops",
+    "full_description": "Automotive Paint Shops"
+  },
+  {
+    "mcc": "7538",
+    "short_description": "automotive_service_shops",
+    "full_description": "Automotive Service Shops"
+  },
+  {
+    "mcc": "7542",
+    "short_description": "car_washes",
+    "full_description": "Car Washes"
+  },
+  {
+    "mcc": "7549",
+    "short_description": "towing_services",
+    "full_description": "Towing Services"
+  },
+  {
+    "mcc": "7622",
+    "short_description": "electronic_repair_shops",
+    "full_description": "Electronic Repair Shops"
+  },
+  {
+    "mcc": "7623",
+    "short_description": "air_conditioning_refrigeration",
+    "full_description": "Air Conditioning and Refrigeration Repair Shops"
+  },
+  {
+    "mcc": "7629",
+    "short_description": "appliance_repair_shops",
+    "full_description": "Appliance Repair Shops, Electrical and Small"
+  },
+  {
+    "mcc": "7631",
+    "short_description": "clock_jewelry_watch",
+    "full_description": "Clock, Jewelry and Watch Repair Shops"
+  },
+  {
+    "mcc": "7641",
+    "short_description": "furniture_reupholstery_repair",
+    "full_description": "Furniture\u2013Reupholstery, Repair and Refinishing"
+  },
+  {
+    "mcc": "7692",
+    "short_description": "welding_repair",
+    "full_description": "Welding Repair"
+  },
+  {
+    "mcc": "7699",
+    "short_description": "miscellaneous_repair_shops",
+    "full_description": "Miscellaneous Repair Shops and Related Services"
+  },
+  {
+    "mcc": "7800",
+    "short_description": "government_owned_lottery",
+    "full_description": "Government Owned Lottery"
+  },
+  {
+    "mcc": "7801",
+    "short_description": "government_licensed_casinos",
+    "full_description": "Government-Licensed Casinos (Online or Internet Gambling)"
+  },
+  {
+    "mcc": "7802",
+    "short_description": "government_licensed_horse_dog",
+    "full_description": "Government-Licensed Horse_Dog Racing"
+  },
+  {
+    "mcc": "7829",
+    "short_description": "motion_picture_video",
+    "full_description": "Motion Picture and Video Tape Production and Distribution"
+  },
+  {
+    "mcc": "7832",
+    "short_description": "motion_picture_theaters",
+    "full_description": "Motion Picture Theaters"
+  },
+  {
+    "mcc": "7833",
+    "short_description": "express_payment_service",
+    "full_description": "Express Payment Service \u2014 Motion Picture Theater"
+  },
+  {
+    "mcc": "7841",
+    "short_description": "dvd_video_tape_rental",
+    "full_description": "DVD_Video Tape Rental Stores"
+  },
+  {
+    "mcc": "7911",
+    "short_description": "dance_halls_schools",
+    "full_description": "Dance Halls, Schools and Studios"
+  },
+  {
+    "mcc": "7922",
+    "short_description": "theatrical_producers_except",
+    "full_description": "Theatrical Producers (Except Motion Pictures), Ticket Agencies"
+  },
+  {
+    "mcc": "7929",
+    "short_description": "bands_orchestras_miscellaneous",
+    "full_description": "Bands, Orchestras and Miscellaneous Entertainers\u2013 Not Elsewhere Classified"
+  },
+  {
+    "mcc": "7932",
+    "short_description": "pool_billiard_establishments",
+    "full_description": "Pool and Billiard Establishments"
+  },
+  {
+    "mcc": "7933",
+    "short_description": "bowling_alleys",
+    "full_description": "Bowling Alleys"
+  },
+  {
+    "mcc": "7941",
+    "short_description": "athletic_fields_commercial",
+    "full_description": "Athletic Fields, Commercial Sports, Professional Sports Clubs, Sports Promoters"
+  },
+  {
+    "mcc": "7991",
+    "short_description": "tourist_attractions_exhibits",
+    "full_description": "Tourist Attractions and Exhibits"
+  },
+  {
+    "mcc": "7992",
+    "short_description": "golf_courses_public",
+    "full_description": "Golf Courses, Public"
+  },
+  {
+    "mcc": "7993",
+    "short_description": "video_amusement_game",
+    "full_description": "Video Amusement Game Supplies"
+  },
+  {
+    "mcc": "7994",
+    "short_description": "video_game_arcades",
+    "full_description": "Video Game Arcades and Establishments"
+  },
+  {
+    "mcc": "7995",
+    "short_description": "gambling_transactions_betting",
+    "full_description": "Gambling Transactions Betting (Sportsbook, fantasy, social gaming; when regulated and not covered by other MCCs)"
+  },
+  {
+    "mcc": "7996",
+    "short_description": "amusement_parks_carnivals",
+    "full_description": "Amusement Parks, Carnivals, Circuses, Carnivals, Fortune Tellers"
+  },
+  {
+    "mcc": "7997",
+    "short_description": "clubs_country_clubs",
+    "full_description": "Clubs\u2013Country Clubs, Membership (Athletic, Recreation, Sports), Private Golf Courses"
+  },
+  {
+    "mcc": "7998",
+    "short_description": "aquariums_dolphinariums_zoos",
+    "full_description": "Aquariums, Dolphinariums, Zoos and Seaquariums"
+  },
+  {
+    "mcc": "7999",
+    "short_description": "recreation_services_elsewhere",
+    "full_description": "Recreation Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "8011",
+    "short_description": "doctors_elsewhere_classified",
+    "full_description": "Doctors\u2013not elsewhere classified"
+  },
+  {
+    "mcc": "8021",
+    "short_description": "dentists_orthodontists",
+    "full_description": "Dentists and Orthodontists"
+  },
+  {
+    "mcc": "8031",
+    "short_description": "osteopathic_physicians",
+    "full_description": "Osteopathic Physicians"
+  },
+  {
+    "mcc": "8041",
+    "short_description": "chiropractors",
+    "full_description": "Chiropractors"
+  },
+  {
+    "mcc": "8042",
+    "short_description": "optometrists_ophthalmologists",
+    "full_description": "Optometrists and Ophthalmologists"
+  },
+  {
+    "mcc": "8043",
+    "short_description": "opticians_optical_goods",
+    "full_description": "Opticians, Optical Goods and Eyeglasses"
+  },
+  {
+    "mcc": "8044",
+    "short_description": "optical_goods_eyeglasses",
+    "full_description": "Optical Goods and Eyeglasses"
+  },
+  {
+    "mcc": "8049",
+    "short_description": "chiropodists_podiatrists",
+    "full_description": "Chiropodists, Podiatrists"
+  },
+  {
+    "mcc": "8050",
+    "short_description": "nursing_personal_care",
+    "full_description": "Nursing and Personal Care Facilities"
+  },
+  {
+    "mcc": "8062",
+    "short_description": "hospitals",
+    "full_description": "Hospitals"
+  },
+  {
+    "mcc": "8071",
+    "short_description": "dental_medical_laboratories",
+    "full_description": "Dental and Medical Laboratories"
+  },
+  {
+    "mcc": "8099",
+    "short_description": "health_practitioners_medical",
+    "full_description": "Health Practitioners, Medical Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "8111",
+    "short_description": "attorneys_legal_services",
+    "full_description": "Attorneys, Legal Services"
+  },
+  {
+    "mcc": "8211",
+    "short_description": "schools_elementary_secondary",
+    "full_description": "Schools, Elementary and Secondary"
+  },
+  {
+    "mcc": "8220",
+    "short_description": "colleges_universities_professional",
+    "full_description": "Colleges, Universities, Professional Schools and Junior Colleges"
+  },
+  {
+    "mcc": "8241",
+    "short_description": "schools_correspondence",
+    "full_description": "Schools, Correspondence"
+  },
+  {
+    "mcc": "8244",
+    "short_description": "schools_business_secretarial",
+    "full_description": "Schools, Business and Secretarial"
+  },
+  {
+    "mcc": "8249",
+    "short_description": "schools_trade_vocational",
+    "full_description": "Schools, Trade and Vocational"
+  },
+  {
+    "mcc": "8299",
+    "short_description": "schools_educational_services",
+    "full_description": "Schools And Educational Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "8351",
+    "short_description": "child_care_services",
+    "full_description": "Child Care Services"
+  },
+  {
+    "mcc": "8398",
+    "short_description": "organizations_charitable_social",
+    "full_description": "Organizations, Charitable and Social Service"
+  },
+  {
+    "mcc": "8641",
+    "short_description": "associations_civic_social",
+    "full_description": "Associations\u2013Civic, Social and Fraternal"
+  },
+  {
+    "mcc": "8651",
+    "short_description": "organizations_political",
+    "full_description": "Organizations, Political"
+  },
+  {
+    "mcc": "8661",
+    "short_description": "organizations_religious",
+    "full_description": "Organizations, Religious"
+  },
+  {
+    "mcc": "8675",
+    "short_description": "automobile_associations",
+    "full_description": "Automobile Associations"
+  },
+  {
+    "mcc": "8699",
+    "short_description": "organizations_membership_elsewhere",
+    "full_description": "Organizations, Membership\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "8734",
+    "short_description": "testing_laboratories_non",
+    "full_description": "Testing Laboratories (Non-Medical)"
+  },
+  {
+    "mcc": "8743",
+    "short_description": "testing_laboratories_non",
+    "full_description": "Testing Laboratories (Non-Medical)"
+  },
+  {
+    "mcc": "8911",
+    "short_description": "architectural_engineering_surveying",
+    "full_description": "Architectural, Engineering and Surveying Services"
+  },
+  {
+    "mcc": "8931",
+    "short_description": "accounting_auditing_bookkeeping",
+    "full_description": "Accounting, Auditing and Bookkeeping Services"
+  },
+  {
+    "mcc": "8999",
+    "short_description": "professional_services_elsewhere",
+    "full_description": "Professional Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "9034",
+    "short_description": "purchasing_pilot",
+    "full_description": "I-Purchasing Pilot"
+  },
+  {
+    "mcc": "9211",
+    "short_description": "court_costs_including",
+    "full_description": "Court Costs Including Alimony and Child Support"
+  },
+  {
+    "mcc": "9222",
+    "short_description": "fines",
+    "full_description": "Fines"
+  },
+  {
+    "mcc": "9223",
+    "short_description": "bail_bond_payments",
+    "full_description": "Bail and Bond Payments"
+  },
+  {
+    "mcc": "9311",
+    "short_description": "tax_payments",
+    "full_description": "Tax Payments"
+  },
+  {
+    "mcc": "9399",
+    "short_description": "government_services_elsewhere",
+    "full_description": "Government Services\u2013Not Elsewhere Classified"
+  },
+  {
+    "mcc": "9401",
+    "short_description": "purchasing_pilot",
+    "full_description": "I-Purchasing Pilot"
+  },
+  {
+    "mcc": "9402",
+    "short_description": "postal_services_government",
+    "full_description": "Postal Services\u2013Government Only"
+  },
+  {
+    "mcc": "9405",
+    "short_description": "intra_government_purchases",
+    "full_description": "Intra-Government Purchases\u2013Government Only"
+  },
+  {
+    "mcc": "9700",
+    "short_description": "automated_referral_service",
+    "full_description": "Automated Referral Service"
+  },
+  {
+    "mcc": "9701",
+    "short_description": "visa_credential_server",
+    "full_description": "Visa Credential Server"
+  },
+  {
+    "mcc": "9702",
+    "short_description": "gcas_emergency_services",
+    "full_description": "GCAS Emergency Services"
+  },
+  {
+    "mcc": "9751",
+    "short_description": "supermarkets_electronic_hot",
+    "full_description": "UK Supermarkets, Electronic Hot File"
+  },
+  {
+    "mcc": "9752",
+    "short_description": "petrol_stations_electronic",
+    "full_description": "UK Petrol Stations, Electronic Hot File"
+  },
+  {
+    "mcc": "9754",
+    "short_description": "gambling_horse_dog",
+    "full_description": "Gambling-Horse, Dog Racing, State Lottery"
+  },
+  {
+    "mcc": "9950",
+    "short_description": "intra_company_purchases",
+    "full_description": "Intra-Company Purchases"
+  },
+  {
+    "mcc": "3000",
+    "short_description": "united_airlines",
+    "full_description": "United Airlines"
+  },
+  {
+    "mcc": "3001",
+    "short_description": "american_airlines",
+    "full_description": "American Airlines"
+  },
+  {
+    "mcc": "3002",
+    "short_description": "pan_american",
+    "full_description": "Pan American"
+  },
+  {
+    "mcc": "3003",
+    "short_description": "eurofly",
+    "full_description": "Eurofly"
+  },
+  {
+    "mcc": "3004",
+    "short_description": "dragon_airlines",
+    "full_description": "Dragon Airlines"
+  },
+  {
+    "mcc": "3005",
+    "short_description": "british_airways",
+    "full_description": "British Airways"
+  },
+  {
+    "mcc": "3006",
+    "short_description": "japan_air_lines",
+    "full_description": "Japan Air Lines"
+  },
+  {
+    "mcc": "3007",
+    "short_description": "air_france",
+    "full_description": "Air France"
+  },
+  {
+    "mcc": "3008",
+    "short_description": "lufthansa_german_airlines",
+    "full_description": "Lufthansa German Airlines"
+  },
+  {
+    "mcc": "3009",
+    "short_description": "air_canada",
+    "full_description": "Air Canada"
+  },
+  {
+    "mcc": "3010",
+    "short_description": "royal_dutch_airlines",
+    "full_description": "Royal Dutch Airlines (KLM Airlines)"
+  },
+  {
+    "mcc": "3011",
+    "short_description": "aeroflot",
+    "full_description": "Aeroflot"
+  },
+  {
+    "mcc": "3012",
+    "short_description": "qantas",
+    "full_description": "Qantas"
+  },
+  {
+    "mcc": "3013",
+    "short_description": "alitalia",
+    "full_description": "Alitalia"
+  },
+  {
+    "mcc": "3014",
+    "short_description": "saudi_arabian_airlines",
+    "full_description": "Saudi Arabian Airlines"
+  },
+  {
+    "mcc": "3015",
+    "short_description": "swiss_international_air",
+    "full_description": "Swiss International Air Lines"
+  },
+  {
+    "mcc": "3016",
+    "short_description": "scandinavian_airline_system",
+    "full_description": "Scandinavian Airline System (SAS)"
+  },
+  {
+    "mcc": "3017",
+    "short_description": "south_african_airways",
+    "full_description": "South African Airways"
+  },
+  {
+    "mcc": "3018",
+    "short_description": "varig",
+    "full_description": "Varig"
+  },
+  {
+    "mcc": "3019",
+    "short_description": "germanwings",
+    "full_description": "Germanwings"
+  },
+  {
+    "mcc": "3020",
+    "short_description": "air_india",
+    "full_description": "Air India"
+  },
+  {
+    "mcc": "3021",
+    "short_description": "air_algerie",
+    "full_description": "Air Algerie"
+  },
+  {
+    "mcc": "3022",
+    "short_description": "philippine_airlines",
+    "full_description": "Philippine Airlines"
+  },
+  {
+    "mcc": "3023",
+    "short_description": "mexicana",
+    "full_description": "Mexicana"
+  },
+  {
+    "mcc": "3024",
+    "short_description": "pakistan_international",
+    "full_description": "Pakistan International"
+  },
+  {
+    "mcc": "3025",
+    "short_description": "air_new_zealand",
+    "full_description": "Air New Zealand Ltd. International"
+  },
+  {
+    "mcc": "3026",
+    "short_description": "emirates_airlines",
+    "full_description": "Emirates Airlines"
+  },
+  {
+    "mcc": "3027",
+    "short_description": "union_transports_aeriens",
+    "full_description": "Union De Transports Aeriens UTA (UTA_interair)"
+  },
+  {
+    "mcc": "3028",
+    "short_description": "air_malta",
+    "full_description": "Air Malta"
+  },
+  {
+    "mcc": "3029",
+    "short_description": "brussels_airlines",
+    "full_description": "SN Brussels Airlines"
+  },
+  {
+    "mcc": "3030",
+    "short_description": "aerolineas_argentinas",
+    "full_description": "Aerolineas Argentinas"
+  },
+  {
+    "mcc": "3031",
+    "short_description": "olympic_airways",
+    "full_description": "Olympic Airways"
+  },
+  {
+    "mcc": "3032",
+    "short_description": "el",
+    "full_description": "El Al"
+  },
+  {
+    "mcc": "3033",
+    "short_description": "ansett_airlines",
+    "full_description": "Ansett Airlines"
+  },
+  {
+    "mcc": "3034",
+    "short_description": "etihadair",
+    "full_description": "Etihadair"
+  },
+  {
+    "mcc": "3035",
+    "short_description": "tap_air_portugal",
+    "full_description": "TAP Air Portugal (TAP)"
+  },
+  {
+    "mcc": "3036",
+    "short_description": "viacao_aerea_sao",
+    "full_description": "Viacao Aerea Sao Paulo (VASP)"
+  },
+  {
+    "mcc": "3037",
+    "short_description": "egyptair",
+    "full_description": "Egyptair"
+  },
+  {
+    "mcc": "3038",
+    "short_description": "kuwait_airways",
+    "full_description": "Kuwait Airways"
+  },
+  {
+    "mcc": "3039",
+    "short_description": "avianca",
+    "full_description": "Avianca"
+  },
+  {
+    "mcc": "3040",
+    "short_description": "gulf_air_bahrain",
+    "full_description": "Gulf Air (Bahrain)"
+  },
+  {
+    "mcc": "3041",
+    "short_description": "balkan_bulgarian_airlines",
+    "full_description": "Balkan-Bulgarian Airlines"
+  },
+  {
+    "mcc": "3042",
+    "short_description": "finnair",
+    "full_description": "Finnair"
+  },
+  {
+    "mcc": "3043",
+    "short_description": "aer_lingus",
+    "full_description": "Aer Lingus"
+  },
+  {
+    "mcc": "3044",
+    "short_description": "air_lanka",
+    "full_description": "Air Lanka"
+  },
+  {
+    "mcc": "3045",
+    "short_description": "nigeria_airways",
+    "full_description": "Nigeria Airways"
+  },
+  {
+    "mcc": "3046",
+    "short_description": "cruzeiro_sul",
+    "full_description": "Cruzeiro Do Sul"
+  },
+  {
+    "mcc": "3047",
+    "short_description": "turk_hava_yollari",
+    "full_description": "Turk Hava Yollari"
+  },
+  {
+    "mcc": "3048",
+    "short_description": "royal_air_maroc",
+    "full_description": "Royal Air Maroc"
+  },
+  {
+    "mcc": "3049",
+    "short_description": "tunis_air",
+    "full_description": "Tunis Air"
+  },
+  {
+    "mcc": "3050",
+    "short_description": "icelandair",
+    "full_description": "Icelandair"
+  },
+  {
+    "mcc": "3051",
+    "short_description": "austrian_airlines",
+    "full_description": "Austrian Airlines"
+  },
+  {
+    "mcc": "3052",
+    "short_description": "lan_airlines",
+    "full_description": "LAN Airlines"
+  },
+  {
+    "mcc": "3053",
+    "short_description": "aviacion_comercio_aviaco",
+    "full_description": "Aviacion Y Comercio (AVIACO)"
+  },
+  {
+    "mcc": "3054",
+    "short_description": "linea_aerea_del",
+    "full_description": "Linea Aerea Del Cobre (LADECO)"
+  },
+  {
+    "mcc": "3055",
+    "short_description": "lloyd_aero_boliviano",
+    "full_description": "Lloyd Aero Boliviano (LAB)"
+  },
+  {
+    "mcc": "3056",
+    "short_description": "jet_airways",
+    "full_description": "Jet Airways"
+  },
+  {
+    "mcc": "3057",
+    "short_description": "virgin_america",
+    "full_description": "Virgin America"
+  },
+  {
+    "mcc": "3058",
+    "short_description": "delta",
+    "full_description": "Delta"
+  },
+  {
+    "mcc": "3059",
+    "short_description": "dba_airline",
+    "full_description": "DBA Airline"
+  },
+  {
+    "mcc": "3060",
+    "short_description": "northwest_airlines",
+    "full_description": "Northwest Airlines"
+  },
+  {
+    "mcc": "3061",
+    "short_description": "continental",
+    "full_description": "Continental"
+  },
+  {
+    "mcc": "3062",
+    "short_description": "hapag_lloyd_express",
+    "full_description": "Hapag-Lloyd Express"
+  },
+  {
+    "mcc": "3063",
+    "short_description": "airways",
+    "full_description": "US Airways"
+  },
+  {
+    "mcc": "3064",
+    "short_description": "adria_airways",
+    "full_description": "Adria Airways"
+  },
+  {
+    "mcc": "3065",
+    "short_description": "airinter",
+    "full_description": "Airinter"
+  },
+  {
+    "mcc": "3066",
+    "short_description": "southwest_airlines",
+    "full_description": "Southwest Airlines"
+  },
+  {
+    "mcc": "3067",
+    "short_description": "vanguard_airlines",
+    "full_description": "Vanguard Airlines"
+  },
+  {
+    "mcc": "3068",
+    "short_description": "air_astana",
+    "full_description": "Air Astana"
+  },
+  {
+    "mcc": "3069",
+    "short_description": "sun_country_airlines",
+    "full_description": "Sun Country Airlines"
+  },
+  {
+    "mcc": "3071",
+    "short_description": "air_british_columbia",
+    "full_description": "Air British Columbia"
+  },
+  {
+    "mcc": "3072",
+    "short_description": "cebu_pacific_airlines",
+    "full_description": "Cebu Pacific Airlines"
+  },
+  {
+    "mcc": "3075",
+    "short_description": "singapore_airlines",
+    "full_description": "Singapore Airlines"
+  },
+  {
+    "mcc": "3076",
+    "short_description": "aeromexico",
+    "full_description": "Aeromexico"
+  },
+  {
+    "mcc": "3077",
+    "short_description": "thai_airways",
+    "full_description": "Thai Airways"
+  },
+  {
+    "mcc": "3078",
+    "short_description": "china_airlines",
+    "full_description": "China Airlines"
+  },
+  {
+    "mcc": "3079",
+    "short_description": "jetstar_airways",
+    "full_description": "Jetstar Airways"
+  },
+  {
+    "mcc": "3081",
+    "short_description": "nordair",
+    "full_description": "NordAir"
+  },
+  {
+    "mcc": "3082",
+    "short_description": "korean_airlines",
+    "full_description": "Korean Airlines"
+  },
+  {
+    "mcc": "3083",
+    "short_description": "air_afrique",
+    "full_description": "Air Afrique"
+  },
+  {
+    "mcc": "3084",
+    "short_description": "eva_airways",
+    "full_description": "Eva Airways"
+  },
+  {
+    "mcc": "3085",
+    "short_description": "midwest_express_airlines",
+    "full_description": "Midwest Express Airlines"
+  },
+  {
+    "mcc": "3086",
+    "short_description": "carnival_airlines",
+    "full_description": "Carnival Airlines"
+  },
+  {
+    "mcc": "3087",
+    "short_description": "metro_airlines",
+    "full_description": "Metro Airlines"
+  },
+  {
+    "mcc": "3088",
+    "short_description": "croatia_air",
+    "full_description": "Croatia Air"
+  },
+  {
+    "mcc": "3089",
+    "short_description": "transaero",
+    "full_description": "Transaero"
+  },
+  {
+    "mcc": "3090",
+    "short_description": "uni_airways_corporation",
+    "full_description": "Uni Airways Corporation"
+  },
+  {
+    "mcc": "3094",
+    "short_description": "zambia_airways",
+    "full_description": "Zambia Airways"
+  },
+  {
+    "mcc": "3096",
+    "short_description": "air_zimbabwe_corp",
+    "full_description": "Air Zimbabwe Corp"
+  },
+  {
+    "mcc": "3097",
+    "short_description": "spanair",
+    "full_description": "Spanair"
+  },
+  {
+    "mcc": "3098",
+    "short_description": "asiana_airlines",
+    "full_description": "Asiana Airlines"
+  },
+  {
+    "mcc": "3099",
+    "short_description": "cathay_pacific",
+    "full_description": "Cathay Pacific"
+  },
+  {
+    "mcc": "3100",
+    "short_description": "malaysian_airline_system",
+    "full_description": "Malaysian Airline System"
+  },
+  {
+    "mcc": "3102",
+    "short_description": "iberia",
+    "full_description": "Iberia"
+  },
+  {
+    "mcc": "3103",
+    "short_description": "garuda",
+    "full_description": "Garuda"
+  },
+  {
+    "mcc": "3106",
+    "short_description": "braathens_s.a.f.e.",
+    "full_description": "Braathens S.A.F.E."
+  },
+  {
+    "mcc": "3110",
+    "short_description": "wings_airways",
+    "full_description": "Wings Airways"
+  },
+  {
+    "mcc": "3111",
+    "short_description": "british_midland",
+    "full_description": "British Midland"
+  },
+  {
+    "mcc": "3112",
+    "short_description": "windward_island",
+    "full_description": "Windward Island"
+  },
+  {
+    "mcc": "3115",
+    "short_description": "tower_air",
+    "full_description": "Tower Air"
+  },
+  {
+    "mcc": "3117",
+    "short_description": "venezolana_international_aviacion",
+    "full_description": "Venezolana International De Aviacion"
+  },
+  {
+    "mcc": "3118",
+    "short_description": "valley_airlines",
+    "full_description": "Valley Airlines"
+  },
+  {
+    "mcc": "3125",
+    "short_description": "tan_sahsa",
+    "full_description": "Tan Sahsa"
+  },
+  {
+    "mcc": "3126",
+    "short_description": "talair_pty_ltd.",
+    "full_description": "Talair PTY Ltd."
+  },
+  {
+    "mcc": "3127",
+    "short_description": "taca_international",
+    "full_description": "Taca International"
+  },
+  {
+    "mcc": "3129",
+    "short_description": "surinam_airways",
+    "full_description": "Surinam Airways"
+  },
+  {
+    "mcc": "3130",
+    "short_description": "sunworld_international",
+    "full_description": "Sunworld International"
+  },
+  {
+    "mcc": "3131",
+    "short_description": "vlm_airlines",
+    "full_description": "VLM Airlines"
+  },
+  {
+    "mcc": "3132",
+    "short_description": "frontier_airlines",
+    "full_description": "Frontier Airlines"
+  },
+  {
+    "mcc": "3133",
+    "short_description": "sunbelt_airlines",
+    "full_description": "Sunbelt Airlines"
+  },
+  {
+    "mcc": "3135",
+    "short_description": "sudan_airways",
+    "full_description": "Sudan Airways"
+  },
+  {
+    "mcc": "3136",
+    "short_description": "qatar_airways",
+    "full_description": "Qatar Airways"
+  },
+  {
+    "mcc": "3137",
+    "short_description": "singleton",
+    "full_description": "Singleton"
+  },
+  {
+    "mcc": "3138",
+    "short_description": "simmons_airlines",
+    "full_description": "Simmons Airlines"
+  },
+  {
+    "mcc": "3143",
+    "short_description": "scenic_airlines",
+    "full_description": "Scenic Airlines"
+  },
+  {
+    "mcc": "3144",
+    "short_description": "virgin_atlantic",
+    "full_description": "Virgin Atlantic"
+  },
+  {
+    "mcc": "3145",
+    "short_description": "san_juan",
+    "full_description": "San Juan"
+  },
+  {
+    "mcc": "3146",
+    "short_description": "luxair",
+    "full_description": "Luxair"
+  },
+  {
+    "mcc": "3148",
+    "short_description": "air_littoral_s.a.",
+    "full_description": "Air Littoral S.A."
+  },
+  {
+    "mcc": "3151",
+    "short_description": "air_zaire",
+    "full_description": "Air Zaire"
+  },
+  {
+    "mcc": "3154",
+    "short_description": "princeville",
+    "full_description": "Princeville"
+  },
+  {
+    "mcc": "3156",
+    "short_description": "fly_ltd.",
+    "full_description": "Go Fly Ltd."
+  },
+  {
+    "mcc": "3159",
+    "short_description": "provincetown_boston_airways",
+    "full_description": "Provincetown-Boston Airways"
+  },
+  {
+    "mcc": "3161",
+    "short_description": "nipon_airways",
+    "full_description": "All Nipon Airways"
+  },
+  {
+    "mcc": "3164",
+    "short_description": "norontair",
+    "full_description": "Norontair"
+  },
+  {
+    "mcc": "3165",
+    "short_description": "new_york_helicopter",
+    "full_description": "New York Helicopter"
+  },
+  {
+    "mcc": "3167",
+    "short_description": "aero_continente",
+    "full_description": "Aero Continente"
+  },
+  {
+    "mcc": "3170",
+    "short_description": "mount_cook",
+    "full_description": "Mount Cook"
+  },
+  {
+    "mcc": "3171",
+    "short_description": "canadian_airlines_international",
+    "full_description": "Canadian Airlines International"
+  },
+  {
+    "mcc": "3172",
+    "short_description": "nationair",
+    "full_description": "Nationair"
+  },
+  {
+    "mcc": "3174",
+    "short_description": "jetblue_airways",
+    "full_description": "Jetblue Airways"
+  },
+  {
+    "mcc": "3175",
+    "short_description": "middle_east_air",
+    "full_description": "Middle East Air"
+  },
+  {
+    "mcc": "3176",
+    "short_description": "metroflight_airlines",
+    "full_description": "Metroflight Airlines"
+  },
+  {
+    "mcc": "3177",
+    "short_description": "airtran_airways",
+    "full_description": "AirTran Airways"
+  },
+  {
+    "mcc": "3178",
+    "short_description": "mesa_air",
+    "full_description": "Mesa Air"
+  },
+  {
+    "mcc": "3180",
+    "short_description": "westjet_airlines",
+    "full_description": "Westjet Airlines"
+  },
+  {
+    "mcc": "3181",
+    "short_description": "malev",
+    "full_description": "Malev"
+  },
+  {
+    "mcc": "3182",
+    "short_description": "lot_polish_airlines",
+    "full_description": "LOT (Polish Airlines)"
+  },
+  {
+    "mcc": "3183",
+    "short_description": "oman_air",
+    "full_description": "Oman Air"
+  },
+  {
+    "mcc": "3184",
+    "short_description": "liat",
+    "full_description": "LIAT"
+  },
+  {
+    "mcc": "3185",
+    "short_description": "linea_aeropostal_venezolana",
+    "full_description": "Linea Aeropostal Venezolana (LAV)"
+  },
+  {
+    "mcc": "3186",
+    "short_description": "lineas_aereas_paraguayas",
+    "full_description": "Lineas Aereas Paraguayas (LAP)"
+  },
+  {
+    "mcc": "3187",
+    "short_description": "lacsa_costa_rica",
+    "full_description": "LACSA (Costa Rica)"
+  },
+  {
+    "mcc": "3188",
+    "short_description": "virgin_express",
+    "full_description": "Virgin Express"
+  },
+  {
+    "mcc": "3190",
+    "short_description": "jugoslav_air",
+    "full_description": "Jugoslav Air"
+  },
+  {
+    "mcc": "3191",
+    "short_description": "island_airlines",
+    "full_description": "Island Airlines"
+  },
+  {
+    "mcc": "3193",
+    "short_description": "indian_airlines",
+    "full_description": "Indian Airlines"
+  },
+  {
+    "mcc": "3196",
+    "short_description": "hawaiian_air",
+    "full_description": "Hawaiian Air"
+  },
+  {
+    "mcc": "3197",
+    "short_description": "havasu_airlines",
+    "full_description": "Havasu Airlines"
+  },
+  {
+    "mcc": "3200",
+    "short_description": "guyana_airways",
+    "full_description": "Guyana Airways"
+  },
+  {
+    "mcc": "3203",
+    "short_description": "golden_pacific_air",
+    "full_description": "Golden Pacific Air"
+  },
+  {
+    "mcc": "3204",
+    "short_description": "freedom_airlines",
+    "full_description": "Freedom Airlines"
+  },
+  {
+    "mcc": "3206",
+    "short_description": "china_eastern_airlines",
+    "full_description": "China Eastern Airlines"
+  },
+  {
+    "mcc": "3211",
+    "short_description": "norwegian_air_shuttle",
+    "full_description": "Norwegian Air Shuttle"
+  },
+  {
+    "mcc": "3212",
+    "short_description": "dominicana_aviacion",
+    "full_description": "Dominicana De Aviacion"
+  },
+  {
+    "mcc": "3213",
+    "short_description": "malmo_aviation",
+    "full_description": "Malmo Aviation"
+  },
+  {
+    "mcc": "3215",
+    "short_description": "dan_air_services",
+    "full_description": "Dan Air Services"
+  },
+  {
+    "mcc": "3216",
+    "short_description": "cumberland_airlines",
+    "full_description": "Cumberland Airlines"
+  },
+  {
+    "mcc": "3217",
+    "short_description": "ceskoslovenske_aerolinie_csa",
+    "full_description": "Ceskoslovenske Aerolinie (CSA)"
+  },
+  {
+    "mcc": "3218",
+    "short_description": "crown_air",
+    "full_description": "Crown Air"
+  },
+  {
+    "mcc": "3219",
+    "short_description": "compania_panamena_aviacion",
+    "full_description": "Compania Panamena De Aviacion (COPA)"
+  },
+  {
+    "mcc": "3220",
+    "short_description": "compania_faucett",
+    "full_description": "Compania Faucett"
+  },
+  {
+    "mcc": "3221",
+    "short_description": "transportes_aeros_militares",
+    "full_description": "Transportes Aeros Militares"
+  },
+  {
+    "mcc": "3222",
+    "short_description": "command_airways",
+    "full_description": "Command Airways"
+  },
+  {
+    "mcc": "3223",
+    "short_description": "comair",
+    "full_description": "Comair"
+  },
+  {
+    "mcc": "3226",
+    "short_description": "skyways",
+    "full_description": "Skyways"
+  },
+  {
+    "mcc": "3228",
+    "short_description": "cayman_airways",
+    "full_description": "Cayman Airways"
+  },
+  {
+    "mcc": "3229",
+    "short_description": "saeta_sociedad_ecuatorianos",
+    "full_description": "SAETA (Sociedad Ecuatorianos De Transportes Aereos)"
+  },
+  {
+    "mcc": "3231",
+    "short_description": "sahsa_servicio_aero",
+    "full_description": "SAHSA (Servicio Aero De Honduras)"
+  },
+  {
+    "mcc": "3233",
+    "short_description": "capitol_air",
+    "full_description": "Capitol Air"
+  },
+  {
+    "mcc": "3234",
+    "short_description": "caribbean_airlines",
+    "full_description": "Caribbean Airlines"
+  },
+  {
+    "mcc": "3235",
+    "short_description": "brockway_air",
+    "full_description": "Brockway Air"
+  },
+  {
+    "mcc": "3236",
+    "short_description": "air_arabia_airline",
+    "full_description": "Air Arabia Airline"
+  },
+  {
+    "mcc": "3238",
+    "short_description": "bemidji_aviation",
+    "full_description": "Bemidji Aviation"
+  },
+  {
+    "mcc": "3239",
+    "short_description": "bar_harbor_airlines",
+    "full_description": "Bar Harbor Airlines"
+  },
+  {
+    "mcc": "3240",
+    "short_description": "bahamasair",
+    "full_description": "Bahamasair"
+  },
+  {
+    "mcc": "3241",
+    "short_description": "aviateca",
+    "full_description": "Aviateca"
+  },
+  {
+    "mcc": "3242",
+    "short_description": "avensa",
+    "full_description": "Avensa"
+  },
+  {
+    "mcc": "3243",
+    "short_description": "austrian_air_service",
+    "full_description": "Austrian Air Service"
+  },
+  {
+    "mcc": "3245",
+    "short_description": "easyjet_air",
+    "full_description": "Easyjet Air"
+  },
+  {
+    "mcc": "3246",
+    "short_description": "ryanair",
+    "full_description": "Ryanair"
+  },
+  {
+    "mcc": "3247",
+    "short_description": "gol_airlines",
+    "full_description": "Gol Airlines"
+  },
+  {
+    "mcc": "3248",
+    "short_description": "tam_airlines",
+    "full_description": "Tam Airlines"
+  },
+  {
+    "mcc": "3251",
+    "short_description": "aloha_airlines",
+    "full_description": "Aloha Airlines"
+  },
+  {
+    "mcc": "3252",
+    "short_description": "antilean_airlines_alm",
+    "full_description": "Antilean Airlines (ALM)"
+  },
+  {
+    "mcc": "3253",
+    "short_description": "america_west",
+    "full_description": "America West"
+  },
+  {
+    "mcc": "3254",
+    "short_description": "u.s._air_shuttle",
+    "full_description": "U.S. Air Shuttle"
+  },
+  {
+    "mcc": "3256",
+    "short_description": "alaska_airlines_inc.",
+    "full_description": "Alaska Airlines Inc."
+  },
+  {
+    "mcc": "3259",
+    "short_description": "american_trans_air",
+    "full_description": "American Trans Air"
+  },
+  {
+    "mcc": "3260",
+    "short_description": "spirit_airlines",
+    "full_description": "Spirit Airlines"
+  },
+  {
+    "mcc": "3261",
+    "short_description": "air_china",
+    "full_description": "Air China"
+  },
+  {
+    "mcc": "3262",
+    "short_description": "reno_air",
+    "full_description": "Reno Air"
+  },
+  {
+    "mcc": "3263",
+    "short_description": "aero_servicio_carabobo",
+    "full_description": "Aero Servicio Carabobo"
+  },
+  {
+    "mcc": "3266",
+    "short_description": "air_seychelles",
+    "full_description": "Air Seychelles"
+  },
+  {
+    "mcc": "3267",
+    "short_description": "air_panama_international",
+    "full_description": "Air Panama International"
+  },
+  {
+    "mcc": "3273",
+    "short_description": "rica_hotels",
+    "full_description": "Rica Hotels"
+  },
+  {
+    "mcc": "3274",
+    "short_description": "inter_nor_hotels",
+    "full_description": "Inter Nor Hotels"
+  },
+  {
+    "mcc": "3280",
+    "short_description": "air_jamaica",
+    "full_description": "Air Jamaica"
+  },
+  {
+    "mcc": "3281",
+    "short_description": "air_djibouti",
+    "full_description": "Air Djibouti"
+  },
+  {
+    "mcc": "3282",
+    "short_description": "air_djibouti",
+    "full_description": "Air Djibouti"
+  },
+  {
+    "mcc": "3284",
+    "short_description": "aero_virgin_islands",
+    "full_description": "Aero Virgin Islands"
+  },
+  {
+    "mcc": "3285",
+    "short_description": "aero_peru",
+    "full_description": "Aero Peru"
+  },
+  {
+    "mcc": "3286",
+    "short_description": "aero_nicaraguensis",
+    "full_description": "Aero Nicaraguensis"
+  },
+  {
+    "mcc": "3287",
+    "short_description": "aero_coach_aviation",
+    "full_description": "Aero Coach Aviation"
+  },
+  {
+    "mcc": "3292",
+    "short_description": "cyprus_airways",
+    "full_description": "Cyprus Airways"
+  },
+  {
+    "mcc": "3293",
+    "short_description": "ecuatoriana",
+    "full_description": "Ecuatoriana"
+  },
+  {
+    "mcc": "3294",
+    "short_description": "ethiopian_airlines",
+    "full_description": "Ethiopian Airlines"
+  },
+  {
+    "mcc": "3295",
+    "short_description": "kenya_airways",
+    "full_description": "Kenya Airways"
+  },
+  {
+    "mcc": "3296",
+    "short_description": "air_berlin",
+    "full_description": "Air Berlin"
+  },
+  {
+    "mcc": "3297",
+    "short_description": "tarom_romanian_air",
+    "full_description": "Tarom Romanian Air Transport"
+  },
+  {
+    "mcc": "3298",
+    "short_description": "air_mauritius",
+    "full_description": "Air Mauritius"
+  },
+  {
+    "mcc": "3299",
+    "short_description": "wideroes_flyveselskap",
+    "full_description": "Wideroes Flyveselskap"
+  },
+  {
+    "mcc": "3351",
+    "short_description": "affiliated_auto_rental",
+    "full_description": "Affiliated Auto Rental"
+  },
+  {
+    "mcc": "3352",
+    "short_description": "american_international",
+    "full_description": "American International"
+  },
+  {
+    "mcc": "3353",
+    "short_description": "brooks_rent_car",
+    "full_description": "Brooks Rent-A-Car"
+  },
+  {
+    "mcc": "3354",
+    "short_description": "action_auto_rental",
+    "full_description": "Action Auto Rental"
+  },
+  {
+    "mcc": "3355",
+    "short_description": "sixt_car_rental",
+    "full_description": "Sixt Car Rental"
+  },
+  {
+    "mcc": "3357",
+    "short_description": "hertz",
+    "full_description": "Hertz"
+  },
+  {
+    "mcc": "3359",
+    "short_description": "payless_car_rental",
+    "full_description": "Payless Car Rental"
+  },
+  {
+    "mcc": "3360",
+    "short_description": "snappy_car_rental",
+    "full_description": "Snappy Car Rental"
+  },
+  {
+    "mcc": "3361",
+    "short_description": "airways",
+    "full_description": "Airways"
+  },
+  {
+    "mcc": "3362",
+    "short_description": "altra_auto_rental",
+    "full_description": "Altra Auto Rental"
+  },
+  {
+    "mcc": "3364",
+    "short_description": "agency_rent_car",
+    "full_description": "Agency Rent-A-Car"
+  },
+  {
+    "mcc": "3366",
+    "short_description": "budget_rent_car",
+    "full_description": "Budget Rent-A-Car"
+  },
+  {
+    "mcc": "3368",
+    "short_description": "holiday_rent_car",
+    "full_description": "Holiday Rent-A-Car"
+  },
+  {
+    "mcc": "3370",
+    "short_description": "rent_wreck",
+    "full_description": "Rent-A-Wreck"
+  },
+  {
+    "mcc": "3374",
+    "short_description": "accent_rent_car",
+    "full_description": "Accent Rent-A-Car"
+  },
+  {
+    "mcc": "3376",
+    "short_description": "ajax_rent_car",
+    "full_description": "Ajax Rent-A-Car"
+  },
+  {
+    "mcc": "3380",
+    "short_description": "triangle_rent_car",
+    "full_description": "Triangle Rent-A-Car"
+  },
+  {
+    "mcc": "3381",
+    "short_description": "europcar",
+    "full_description": "Europcar"
+  },
+  {
+    "mcc": "3385",
+    "short_description": "tropical_rent_car",
+    "full_description": "Tropical Rent-A-Car"
+  },
+  {
+    "mcc": "3386",
+    "short_description": "showcase_rental_cars",
+    "full_description": "Showcase Rental Cars"
+  },
+  {
+    "mcc": "3387",
+    "short_description": "alamo_rent_car",
+    "full_description": "Alamo Rent-A-Car"
+  },
+  {
+    "mcc": "3388",
+    "short_description": "merchants_rent_car",
+    "full_description": "Merchants Rent-A-Car"
+  },
+  {
+    "mcc": "3389",
+    "short_description": "avis_rent_car",
+    "full_description": "Avis Rent-A-Car"
+  },
+  {
+    "mcc": "3390",
+    "short_description": "dollar_rent_car",
+    "full_description": "Dollar Rent-A-Car"
+  },
+  {
+    "mcc": "3391",
+    "short_description": "europe_car",
+    "full_description": "Europe By Car"
+  },
+  {
+    "mcc": "3393",
+    "short_description": "national_car_rental",
+    "full_description": "National Car Rental"
+  },
+  {
+    "mcc": "3394",
+    "short_description": "kemwell_group",
+    "full_description": "Kemwell Group"
+  },
+  {
+    "mcc": "3395",
+    "short_description": "thrifty_car_rental",
+    "full_description": "Thrifty Car Rental"
+  },
+  {
+    "mcc": "3396",
+    "short_description": "tilden_rent_car",
+    "full_description": "Tilden Rent-A-Car"
+  },
+  {
+    "mcc": "3398",
+    "short_description": "econo_car_rent",
+    "full_description": "Econo-Car Rent-A-Car"
+  },
+  {
+    "mcc": "3400",
+    "short_description": "auto_host_rental",
+    "full_description": "Auto Host Rental Cars"
+  },
+  {
+    "mcc": "3405",
+    "short_description": "enterprise_rent_car",
+    "full_description": "Enterprise Rent-A-Car"
+  },
+  {
+    "mcc": "3409",
+    "short_description": "general_rent_car",
+    "full_description": "General Rent-A-Car"
+  },
+  {
+    "mcc": "3412",
+    "short_description": "rent_car",
+    "full_description": "A1 Rent-A-Car"
+  },
+  {
+    "mcc": "3414",
+    "short_description": "godfrey_national",
+    "full_description": "Godfrey National"
+  },
+  {
+    "mcc": "3420",
+    "short_description": "ansa_international",
+    "full_description": "Ansa International"
+  },
+  {
+    "mcc": "3421",
+    "short_description": "allstate",
+    "full_description": "Allstate"
+  },
+  {
+    "mcc": "3423",
+    "short_description": "avcar",
+    "full_description": "AVCAR"
+  },
+  {
+    "mcc": "3425",
+    "short_description": "automate",
+    "full_description": "Automate"
+  },
+  {
+    "mcc": "3427",
+    "short_description": "avon_rent_car",
+    "full_description": "Avon Rent-A-Car"
+  },
+  {
+    "mcc": "3428",
+    "short_description": "carey",
+    "full_description": "Carey"
+  },
+  {
+    "mcc": "3429",
+    "short_description": "insurance_rent_car",
+    "full_description": "Insurance Rent-A-Car"
+  },
+  {
+    "mcc": "3430",
+    "short_description": "major_rent_car",
+    "full_description": "Major Rent-A-Car"
+  },
+  {
+    "mcc": "3431",
+    "short_description": "replacement_rent_car",
+    "full_description": "Replacement Rent-A-Car"
+  },
+  {
+    "mcc": "3432",
+    "short_description": "reserve_rent_car",
+    "full_description": "Reserve Rent-A-Car"
+  },
+  {
+    "mcc": "3433",
+    "short_description": "ugly_duckling_rent",
+    "full_description": "Ugly Duckling Rent-A-Car"
+  },
+  {
+    "mcc": "3434",
+    "short_description": "usa",
+    "full_description": "USA"
+  },
+  {
+    "mcc": "3435",
+    "short_description": "value_rent_car",
+    "full_description": "Value Rent-A-Car"
+  },
+  {
+    "mcc": "3436",
+    "short_description": "autohansa",
+    "full_description": "Autohansa"
+  },
+  {
+    "mcc": "3437",
+    "short_description": "cite",
+    "full_description": "Cite"
+  },
+  {
+    "mcc": "3438",
+    "short_description": "interent",
+    "full_description": "Interent"
+  },
+  {
+    "mcc": "3439",
+    "short_description": "milleville",
+    "full_description": "Milleville"
+  },
+  {
+    "mcc": "3441",
+    "short_description": "advantage_rent_car",
+    "full_description": "Advantage Rent A Car"
+  },
+  {
+    "mcc": "3501",
+    "short_description": "holiday_inns",
+    "full_description": "Holiday Inns"
+  },
+  {
+    "mcc": "3502",
+    "short_description": "best_western",
+    "full_description": "Best Western"
+  },
+  {
+    "mcc": "3503",
+    "short_description": "sheraton",
+    "full_description": "Sheraton"
+  },
+  {
+    "mcc": "3504",
+    "short_description": "hilton",
+    "full_description": "Hilton"
+  },
+  {
+    "mcc": "3505",
+    "short_description": "trusthouse_forte",
+    "full_description": "Trusthouse Forte"
+  },
+  {
+    "mcc": "3506",
+    "short_description": "golden_tulip",
+    "full_description": "Golden Tulip"
+  },
+  {
+    "mcc": "3507",
+    "short_description": "friendship_inns_international",
+    "full_description": "Friendship Inns International"
+  },
+  {
+    "mcc": "3508",
+    "short_description": "quality_international",
+    "full_description": "Quality International"
+  },
+  {
+    "mcc": "3509",
+    "short_description": "marriott",
+    "full_description": "Marriott"
+  },
+  {
+    "mcc": "3510",
+    "short_description": "days_inns_america",
+    "full_description": "Days Inns Of America"
+  },
+  {
+    "mcc": "3511",
+    "short_description": "arabella_hotels",
+    "full_description": "Arabella Hotels"
+  },
+  {
+    "mcc": "3512",
+    "short_description": "intercontinental",
+    "full_description": "Intercontinental"
+  },
+  {
+    "mcc": "3513",
+    "short_description": "westin_hotels",
+    "full_description": "Westin Hotels"
+  },
+  {
+    "mcc": "3514",
+    "short_description": "amerisuites",
+    "full_description": "Amerisuites"
+  },
+  {
+    "mcc": "3515",
+    "short_description": "rodeway_inns_international",
+    "full_description": "Rodeway Inns International"
+  },
+  {
+    "mcc": "3516",
+    "short_description": "quinta_motor_inns",
+    "full_description": "La Quinta Motor Inns"
+  },
+  {
+    "mcc": "3517",
+    "short_description": "americana_hotels_corporation",
+    "full_description": "Americana Hotels Corporation"
+  },
+  {
+    "mcc": "3518",
+    "short_description": "sol_hotels",
+    "full_description": "Sol Hotels"
+  },
+  {
+    "mcc": "3519",
+    "short_description": "plm_etap_international",
+    "full_description": "PLM_ETAP International"
+  },
+  {
+    "mcc": "3520",
+    "short_description": "meridien",
+    "full_description": "Meridien"
+  },
+  {
+    "mcc": "3521",
+    "short_description": "crest_hotels",
+    "full_description": "Crest Hotels"
+  },
+  {
+    "mcc": "3522",
+    "short_description": "tokyo_group",
+    "full_description": "Tokyo Group"
+  },
+  {
+    "mcc": "3523",
+    "short_description": "peninsula_hotels",
+    "full_description": "Peninsula Hotels"
+  },
+  {
+    "mcc": "3524",
+    "short_description": "welcomgroup",
+    "full_description": "Welcomgroup"
+  },
+  {
+    "mcc": "3525",
+    "short_description": "dunfey_hotels",
+    "full_description": "Dunfey Hotels"
+  },
+  {
+    "mcc": "3526",
+    "short_description": "prince_hotels",
+    "full_description": "Prince Hotels"
+  },
+  {
+    "mcc": "3527",
+    "short_description": "downtowner_passport",
+    "full_description": "Downtowner Passport"
+  },
+  {
+    "mcc": "3528",
+    "short_description": "thunderbird_red_lion",
+    "full_description": "Thunderbird_Red Lion"
+  },
+  {
+    "mcc": "3529",
+    "short_description": "canadian_pacific",
+    "full_description": "CP (Canadian Pacific)"
+  },
+  {
+    "mcc": "3530",
+    "short_description": "renaissance_hotels",
+    "full_description": "Renaissance Hotels"
+  },
+  {
+    "mcc": "3531",
+    "short_description": "kauai_coconut_beach",
+    "full_description": "Kauai Coconut Beach Resort"
+  },
+  {
+    "mcc": "3532",
+    "short_description": "royal_kona_resort",
+    "full_description": "Royal Kona Resort"
+  },
+  {
+    "mcc": "3533",
+    "short_description": "park_inn_radisson",
+    "full_description": "Park Inn by Radisson"
+  },
+  {
+    "mcc": "3534",
+    "short_description": "southern_pacific_hotel",
+    "full_description": "Southern Pacific Hotel"
+  },
+  {
+    "mcc": "3535",
+    "short_description": "hilton_international",
+    "full_description": "Hilton International"
+  },
+  {
+    "mcc": "3536",
+    "short_description": "amfac_hotels",
+    "full_description": "AMFAC Hotels"
+  },
+  {
+    "mcc": "3537",
+    "short_description": "ana_hotels",
+    "full_description": "Ana Hotels"
+  },
+  {
+    "mcc": "3538",
+    "short_description": "concorde_hotels",
+    "full_description": "Concorde Hotels"
+  },
+  {
+    "mcc": "3539",
+    "short_description": "summerfield_suites_hotel",
+    "full_description": "Summerfield Suites Hotel"
+  },
+  {
+    "mcc": "3540",
+    "short_description": "iberotel",
+    "full_description": "Iberotel"
+  },
+  {
+    "mcc": "3541",
+    "short_description": "hotel_okura",
+    "full_description": "Hotel Okura"
+  },
+  {
+    "mcc": "3542",
+    "short_description": "royal_hotels",
+    "full_description": "Royal Hotels"
+  },
+  {
+    "mcc": "3543",
+    "short_description": "four_seasons",
+    "full_description": "Four Seasons"
+  },
+  {
+    "mcc": "3544",
+    "short_description": "cigahotels",
+    "full_description": "Cigahotels"
+  },
+  {
+    "mcc": "3545",
+    "short_description": "shangri_international",
+    "full_description": "Shangri-La International"
+  },
+  {
+    "mcc": "3546",
+    "short_description": "hotel_sierra",
+    "full_description": "Hotel Sierra"
+  },
+  {
+    "mcc": "3547",
+    "short_description": "breakers_resort",
+    "full_description": "Breakers Resort"
+  },
+  {
+    "mcc": "3548",
+    "short_description": "hotels_melia",
+    "full_description": "Hotels Melia"
+  },
+  {
+    "mcc": "3549",
+    "short_description": "auberge_des_governeurs",
+    "full_description": "Auberge Des Governeurs"
+  },
+  {
+    "mcc": "3550",
+    "short_description": "regal_inns",
+    "full_description": "Regal 8 Inns"
+  },
+  {
+    "mcc": "3551",
+    "short_description": "mirage_hotel_casino",
+    "full_description": "Mirage Hotel and Casino"
+  },
+  {
+    "mcc": "3552",
+    "short_description": "coast_hotels",
+    "full_description": "Coast Hotels"
+  },
+  {
+    "mcc": "3553",
+    "short_description": "parks_inns_international",
+    "full_description": "Parks Inns International"
+  },
+  {
+    "mcc": "3554",
+    "short_description": "pinehurst_resort",
+    "full_description": "Pinehurst Resort"
+  },
+  {
+    "mcc": "3555",
+    "short_description": "treasure_island_hotel",
+    "full_description": "Treasure Island Hotel and Casino"
+  },
+  {
+    "mcc": "3556",
+    "short_description": "barton_creek_resort",
+    "full_description": "Barton Creek Resort"
+  },
+  {
+    "mcc": "3557",
+    "short_description": "manhattan_east_suite",
+    "full_description": "Manhattan East Suite Hotels"
+  },
+  {
+    "mcc": "3558",
+    "short_description": "jolly_hotels",
+    "full_description": "Jolly Hotels"
+  },
+  {
+    "mcc": "3559",
+    "short_description": "candlewood_suites",
+    "full_description": "Candlewood Suites"
+  },
+  {
+    "mcc": "3560",
+    "short_description": "aladdin_resort_casino",
+    "full_description": "Aladdin Resort and Casino"
+  },
+  {
+    "mcc": "3561",
+    "short_description": "golden_nugget",
+    "full_description": "Golden Nugget"
+  },
+  {
+    "mcc": "3562",
+    "short_description": "comfort_hotel_international",
+    "full_description": "Comfort Hotel International"
+  },
+  {
+    "mcc": "3563",
+    "short_description": "journeys_end_motels",
+    "full_description": "Journeys End Motels"
+  },
+  {
+    "mcc": "3564",
+    "short_description": "sams_town_hotel",
+    "full_description": "Sams Town Hotel and Casino"
+  },
+  {
+    "mcc": "3565",
+    "short_description": "relax_inns",
+    "full_description": "Relax Inns"
+  },
+  {
+    "mcc": "3566",
+    "short_description": "garden_place_hotel",
+    "full_description": "Garden Place Hotel"
+  },
+  {
+    "mcc": "3567",
+    "short_description": "soho_grand_hotel",
+    "full_description": "Soho Grand Hotel"
+  },
+  {
+    "mcc": "3568",
+    "short_description": "ladbroke_hotels",
+    "full_description": "Ladbroke Hotels"
+  },
+  {
+    "mcc": "3569",
+    "short_description": "tribeca_grand_hotel",
+    "full_description": "Tribeca Grand Hotel"
+  },
+  {
+    "mcc": "3570",
+    "short_description": "grand_met_forum",
+    "full_description": "Grand Met Forum Hotels"
+  },
+  {
+    "mcc": "3571",
+    "short_description": "grand_wailea_resort",
+    "full_description": "Grand Wailea Resort"
+  },
+  {
+    "mcc": "3572",
+    "short_description": "miyako_hotel_kintetsu",
+    "full_description": "Miyako Hotel_Kintetsu"
+  },
+  {
+    "mcc": "3573",
+    "short_description": "sandman_hotels",
+    "full_description": "Sandman Hotels"
+  },
+  {
+    "mcc": "3574",
+    "short_description": "venture_inn",
+    "full_description": "Venture Inn"
+  },
+  {
+    "mcc": "3575",
+    "short_description": "vagabond_hotels",
+    "full_description": "Vagabond Hotels"
+  },
+  {
+    "mcc": "3576",
+    "short_description": "quinta_resort",
+    "full_description": "La Quinta Resort"
+  },
+  {
+    "mcc": "3577",
+    "short_description": "mandarin_international",
+    "full_description": "Mandarin International"
+  },
+  {
+    "mcc": "3578",
+    "short_description": "frankenmuth_bavarian",
+    "full_description": "Frankenmuth Bavarian"
+  },
+  {
+    "mcc": "3579",
+    "short_description": "hotel_mercure",
+    "full_description": "Hotel Mercure"
+  },
+  {
+    "mcc": "3580",
+    "short_description": "hotel_del_coronado",
+    "full_description": "Hotel Del Coronado"
+  },
+  {
+    "mcc": "3581",
+    "short_description": "delta_hotels",
+    "full_description": "Delta Hotels"
+  },
+  {
+    "mcc": "3582",
+    "short_description": "california_hotel_casino",
+    "full_description": "California Hotel and Casino"
+  },
+  {
+    "mcc": "3583",
+    "short_description": "radisson_blu",
+    "full_description": "Radisson BLU"
+  },
+  {
+    "mcc": "3584",
+    "short_description": "princess_hotels_international",
+    "full_description": "Princess Hotels International"
+  },
+  {
+    "mcc": "3585",
+    "short_description": "hungar_hotels",
+    "full_description": "Hungar Hotels"
+  },
+  {
+    "mcc": "3586",
+    "short_description": "sokos_hotel",
+    "full_description": "Sokos Hotel"
+  },
+  {
+    "mcc": "3587",
+    "short_description": "doral_hotels",
+    "full_description": "Doral Hotels"
+  },
+  {
+    "mcc": "3588",
+    "short_description": "helmsley_hotels",
+    "full_description": "Helmsley Hotels"
+  },
+  {
+    "mcc": "3589",
+    "short_description": "doral_golf_resort",
+    "full_description": "Doral Golf Resort"
+  },
+  {
+    "mcc": "3590",
+    "short_description": "fairmont_hotels_corporation",
+    "full_description": "Fairmont Hotels Corporation"
+  },
+  {
+    "mcc": "3591",
+    "short_description": "sonesta_international_hotels",
+    "full_description": "Sonesta International Hotels"
+  },
+  {
+    "mcc": "3592",
+    "short_description": "omni_international",
+    "full_description": "Omni International"
+  },
+  {
+    "mcc": "3593",
+    "short_description": "cunard_hotels",
+    "full_description": "Cunard Hotels"
+  },
+  {
+    "mcc": "3594",
+    "short_description": "arizona_biltmore",
+    "full_description": "Arizona Biltmore"
+  },
+  {
+    "mcc": "3595",
+    "short_description": "hospitality_inns",
+    "full_description": "Hospitality Inns"
+  },
+  {
+    "mcc": "3596",
+    "short_description": "wynn_las_vegas",
+    "full_description": "Wynn Las Vegas"
+  },
+  {
+    "mcc": "3597",
+    "short_description": "riverside_resort_casino",
+    "full_description": "Riverside Resort and Casino"
+  },
+  {
+    "mcc": "3598",
+    "short_description": "regent_hotels",
+    "full_description": "Regent Hotels"
+  },
+  {
+    "mcc": "3599",
+    "short_description": "pannonia_hotels",
+    "full_description": "Pannonia Hotels"
+  },
+  {
+    "mcc": "3600",
+    "short_description": "saddlebrook_resort_tampa",
+    "full_description": "Saddlebrook Resort\u2013Tampa"
+  },
+  {
+    "mcc": "3601",
+    "short_description": "tradewinds_resort",
+    "full_description": "Tradewinds Resort"
+  },
+  {
+    "mcc": "3602",
+    "short_description": "hudson_hotel",
+    "full_description": "Hudson Hotel"
+  },
+  {
+    "mcc": "3603",
+    "short_description": "noahs_hotel_melbourne",
+    "full_description": "Noahs Hotel (Melbourne)"
+  },
+  {
+    "mcc": "3604",
+    "short_description": "hilton_garden_inn",
+    "full_description": "Hilton Garden Inn"
+  },
+  {
+    "mcc": "3605",
+    "short_description": "jurys_doyle_hotel",
+    "full_description": "Jurys Doyle Hotel Group"
+  },
+  {
+    "mcc": "3606",
+    "short_description": "jefferson_hotel",
+    "full_description": "Jefferson Hotel"
+  },
+  {
+    "mcc": "3607",
+    "short_description": "fontainebleau_resort",
+    "full_description": "Fontainebleau Resort"
+  },
+  {
+    "mcc": "3608",
+    "short_description": "gaylord_opryland",
+    "full_description": "Gaylord Opryland"
+  },
+  {
+    "mcc": "3609",
+    "short_description": "gaylord_palms",
+    "full_description": "Gaylord Palms"
+  },
+  {
+    "mcc": "3610",
+    "short_description": "gaylord_texan",
+    "full_description": "Gaylord Texan"
+  },
+  {
+    "mcc": "3611",
+    "short_description": "mon_inn",
+    "full_description": "C MON INN"
+  },
+  {
+    "mcc": "3612",
+    "short_description": "moevenpick",
+    "full_description": "Moevenpick"
+  },
+  {
+    "mcc": "3613",
+    "short_description": "microtel_inn_suites",
+    "full_description": "Microtel Inn and Suites"
+  },
+  {
+    "mcc": "3614",
+    "short_description": "americinn",
+    "full_description": "AmericInn"
+  },
+  {
+    "mcc": "3615",
+    "short_description": "travelodge_motels",
+    "full_description": "Travelodge Motels"
+  },
+  {
+    "mcc": "3616",
+    "short_description": "hermitage_hotels",
+    "full_description": "Hermitage Hotels"
+  },
+  {
+    "mcc": "3617",
+    "short_description": "america's_best_value",
+    "full_description": "America's Best Value Inn"
+  },
+  {
+    "mcc": "3618",
+    "short_description": "great_wolf",
+    "full_description": "Great Wolf"
+  },
+  {
+    "mcc": "3619",
+    "short_description": "aloft",
+    "full_description": "Aloft"
+  },
+  {
+    "mcc": "3620",
+    "short_description": "binions_horseshoe_club",
+    "full_description": "Binions Horseshoe Club"
+  },
+  {
+    "mcc": "3621",
+    "short_description": "extended_stay",
+    "full_description": "Extended Stay"
+  },
+  {
+    "mcc": "3622",
+    "short_description": "merlin_hotel_perth",
+    "full_description": "Merlin Hotel (Perth)"
+  },
+  {
+    "mcc": "3623",
+    "short_description": "dorint_hotels",
+    "full_description": "Dorint Hotels"
+  },
+  {
+    "mcc": "3624",
+    "short_description": "lady_luck_hotel",
+    "full_description": "Lady Luck Hotel and Casino"
+  },
+  {
+    "mcc": "3625",
+    "short_description": "hotel_universal",
+    "full_description": "Hotel Universal"
+  },
+  {
+    "mcc": "3626",
+    "short_description": "studio_plus",
+    "full_description": "Studio Plus"
+  },
+  {
+    "mcc": "3627",
+    "short_description": "extended_stay_america",
+    "full_description": "Extended Stay America"
+  },
+  {
+    "mcc": "3628",
+    "short_description": "excalibur_hotel_casino",
+    "full_description": "Excalibur Hotel and Casino"
+  },
+  {
+    "mcc": "3629",
+    "short_description": "dan_hotels",
+    "full_description": "Dan Hotels"
+  },
+  {
+    "mcc": "3630",
+    "short_description": "extended_stay_deluxe",
+    "full_description": "Extended Stay Deluxe"
+  },
+  {
+    "mcc": "3631",
+    "short_description": "sleep_inn",
+    "full_description": "Sleep Inn"
+  },
+  {
+    "mcc": "3632",
+    "short_description": "phoenician",
+    "full_description": "The Phoenician"
+  },
+  {
+    "mcc": "3633",
+    "short_description": "rank_hotels",
+    "full_description": "Rank Hotels"
+  },
+  {
+    "mcc": "3634",
+    "short_description": "swissotel",
+    "full_description": "Swissotel"
+  },
+  {
+    "mcc": "3635",
+    "short_description": "reso_hotels",
+    "full_description": "Reso Hotels"
+  },
+  {
+    "mcc": "3636",
+    "short_description": "sarova_hotels",
+    "full_description": "Sarova Hotels"
+  },
+  {
+    "mcc": "3637",
+    "short_description": "ramada_inns",
+    "full_description": "Ramada Inns"
+  },
+  {
+    "mcc": "3638",
+    "short_description": "howard_johnson",
+    "full_description": "Howard Johnson"
+  },
+  {
+    "mcc": "3639",
+    "short_description": "mount_charlotte_hotels",
+    "full_description": "Mount Charlotte Hotels"
+  },
+  {
+    "mcc": "3640",
+    "short_description": "hyatt_hotels_international",
+    "full_description": "Hyatt Hotels_International"
+  },
+  {
+    "mcc": "3641",
+    "short_description": "sofitel_hotels",
+    "full_description": "Sofitel Hotels"
+  },
+  {
+    "mcc": "3642",
+    "short_description": "novotel_sieh_accor",
+    "full_description": "Novotel Sieh (Accor)"
+  },
+  {
+    "mcc": "3643",
+    "short_description": "steigenberger",
+    "full_description": "Steigenberger"
+  },
+  {
+    "mcc": "3644",
+    "short_description": "econo_travel_motor",
+    "full_description": "Econo-Travel Motor Hotel"
+  },
+  {
+    "mcc": "3645",
+    "short_description": "queens_moat_houses",
+    "full_description": "Queens Moat Houses"
+  },
+  {
+    "mcc": "3646",
+    "short_description": "swallow_hotels",
+    "full_description": "Swallow Hotels"
+  },
+  {
+    "mcc": "3647",
+    "short_description": "grupo_hotels_husa",
+    "full_description": "Grupo Hotels HUSA SA"
+  },
+  {
+    "mcc": "3648",
+    "short_description": "vere_hotels",
+    "full_description": "De Vere Hotels"
+  },
+  {
+    "mcc": "3649",
+    "short_description": "radisson",
+    "full_description": "Radisson"
+  },
+  {
+    "mcc": "3650",
+    "short_description": "red_roof_inns",
+    "full_description": "Red Roof Inns"
+  },
+  {
+    "mcc": "3651",
+    "short_description": "imperial_london_hotels",
+    "full_description": "Imperial London Hotels"
+  },
+  {
+    "mcc": "3652",
+    "short_description": "embassy_hotels",
+    "full_description": "Embassy Hotels"
+  },
+  {
+    "mcc": "3653",
+    "short_description": "penta_hotels",
+    "full_description": "Penta Hotels"
+  },
+  {
+    "mcc": "3654",
+    "short_description": "loews_hotels",
+    "full_description": "Loews Hotels"
+  },
+  {
+    "mcc": "3655",
+    "short_description": "scandic_hotels",
+    "full_description": "Scandic Hotels"
+  },
+  {
+    "mcc": "3656",
+    "short_description": "sara_hotels",
+    "full_description": "Sara Hotels"
+  },
+  {
+    "mcc": "3657",
+    "short_description": "oberoi_hotels",
+    "full_description": "Oberoi Hotels"
+  },
+  {
+    "mcc": "3658",
+    "short_description": "new_otani_hotels",
+    "full_description": "New Otani Hotels"
+  },
+  {
+    "mcc": "3659",
+    "short_description": "taj_hotels_intl",
+    "full_description": "Taj Hotels Intl"
+  },
+  {
+    "mcc": "3660",
+    "short_description": "knights_inn",
+    "full_description": "Knights Inn"
+  },
+  {
+    "mcc": "3661",
+    "short_description": "metropole_hotels",
+    "full_description": "Metropole Hotels"
+  },
+  {
+    "mcc": "3662",
+    "short_description": "circus_circus_hotel",
+    "full_description": "Circus Circus Hotel and Casino"
+  },
+  {
+    "mcc": "3663",
+    "short_description": "hoteles_presidente",
+    "full_description": "Hoteles El Presidente"
+  },
+  {
+    "mcc": "3664",
+    "short_description": "flag_inns",
+    "full_description": "Flag Inns"
+  },
+  {
+    "mcc": "3665",
+    "short_description": "hampton_inns",
+    "full_description": "Hampton Inns"
+  },
+  {
+    "mcc": "3666",
+    "short_description": "stakis_hotels",
+    "full_description": "Stakis Hotels"
+  },
+  {
+    "mcc": "3667",
+    "short_description": "luxor_hotel_casino",
+    "full_description": "Luxor Hotel and Casino"
+  },
+  {
+    "mcc": "3668",
+    "short_description": "maritim",
+    "full_description": "Maritim"
+  },
+  {
+    "mcc": "3669",
+    "short_description": "eldorado_hotel_casino",
+    "full_description": "Eldorado Hotel and Casino"
+  },
+  {
+    "mcc": "3670",
+    "short_description": "arcade",
+    "full_description": "Arcade"
+  },
+  {
+    "mcc": "3671",
+    "short_description": "arctia",
+    "full_description": "Arctia"
+  },
+  {
+    "mcc": "3672",
+    "short_description": "campanile",
+    "full_description": "Campanile"
+  },
+  {
+    "mcc": "3673",
+    "short_description": "ibusz_hotels",
+    "full_description": "Ibusz Hotels"
+  },
+  {
+    "mcc": "3674",
+    "short_description": "rantasipi_hotels",
+    "full_description": "Rantasipi Hotels"
+  },
+  {
+    "mcc": "3675",
+    "short_description": "interhotel_cedok",
+    "full_description": "Interhotel Cedok"
+  },
+  {
+    "mcc": "3676",
+    "short_description": "monte_carlo_hotel",
+    "full_description": "Monte Carlo Hotel and Casino"
+  },
+  {
+    "mcc": "3677",
+    "short_description": "climat_france",
+    "full_description": "Climat De France"
+  },
+  {
+    "mcc": "3678",
+    "short_description": "cumulus_hotels",
+    "full_description": "Cumulus Hotels"
+  },
+  {
+    "mcc": "3679",
+    "short_description": "silver_legacy_hotel",
+    "full_description": "Silver Legacy Hotel and Casino"
+  },
+  {
+    "mcc": "3680",
+    "short_description": "hoteis_othan",
+    "full_description": "Hoteis Othan"
+  },
+  {
+    "mcc": "3681",
+    "short_description": "adams_mark",
+    "full_description": "Adams Mark"
+  },
+  {
+    "mcc": "3682",
+    "short_description": "sahara_hotel_casino",
+    "full_description": "Sahara Hotel and Casino"
+  },
+  {
+    "mcc": "3683",
+    "short_description": "bradbury_suites",
+    "full_description": "Bradbury Suites"
+  },
+  {
+    "mcc": "3684",
+    "short_description": "budget_host_inns",
+    "full_description": "Budget Host Inns"
+  },
+  {
+    "mcc": "3685",
+    "short_description": "budgetel",
+    "full_description": "Budgetel"
+  },
+  {
+    "mcc": "3686",
+    "short_description": "suisse_chalet",
+    "full_description": "Suisse Chalet"
+  },
+  {
+    "mcc": "3687",
+    "short_description": "clarion_hotel",
+    "full_description": "Clarion Hotel"
+  },
+  {
+    "mcc": "3688",
+    "short_description": "compri_hotel",
+    "full_description": "Compri Hotel"
+  },
+  {
+    "mcc": "3689",
+    "short_description": "consort",
+    "full_description": "Consort"
+  },
+  {
+    "mcc": "3690",
+    "short_description": "courtyard_marriott",
+    "full_description": "Courtyard by Marriott"
+  },
+  {
+    "mcc": "3691",
+    "short_description": "dillon_inn",
+    "full_description": "Dillon Inn"
+  },
+  {
+    "mcc": "3692",
+    "short_description": "doubletree",
+    "full_description": "Doubletree"
+  },
+  {
+    "mcc": "3693",
+    "short_description": "drury_inn",
+    "full_description": "Drury Inn"
+  },
+  {
+    "mcc": "3694",
+    "short_description": "economy_inns_america",
+    "full_description": "Economy Inns Of America"
+  },
+  {
+    "mcc": "3695",
+    "short_description": "embassy_suites",
+    "full_description": "Embassy Suites"
+  },
+  {
+    "mcc": "3696",
+    "short_description": "excel_inn",
+    "full_description": "Excel Inn"
+  },
+  {
+    "mcc": "3697",
+    "short_description": "fairfield_hotel",
+    "full_description": "Fairfield Hotel"
+  },
+  {
+    "mcc": "3698",
+    "short_description": "harley_hotel",
+    "full_description": "Harley Hotel"
+  },
+  {
+    "mcc": "3699",
+    "short_description": "midway_motor_lodge",
+    "full_description": "Midway Motor Lodge"
+  },
+  {
+    "mcc": "3700",
+    "short_description": "motel",
+    "full_description": "Motel 6"
+  },
+  {
+    "mcc": "3701",
+    "short_description": "mansion_del_rio",
+    "full_description": "La Mansion Del Rio"
+  },
+  {
+    "mcc": "3702",
+    "short_description": "registry_hotels",
+    "full_description": "Registry Hotels"
+  },
+  {
+    "mcc": "3703",
+    "short_description": "residence_inn",
+    "full_description": "Residence Inn"
+  },
+  {
+    "mcc": "3704",
+    "short_description": "royce_hotel",
+    "full_description": "Royce Hotel"
+  },
+  {
+    "mcc": "3705",
+    "short_description": "sandman_inn",
+    "full_description": "Sandman Inn"
+  },
+  {
+    "mcc": "3706",
+    "short_description": "shilo_inn",
+    "full_description": "Shilo Inn"
+  },
+  {
+    "mcc": "3707",
+    "short_description": "shoneys_inn",
+    "full_description": "Shoneys Inn"
+  },
+  {
+    "mcc": "3708",
+    "short_description": "virgin_river_hotel",
+    "full_description": "Virgin River Hotel and Casino"
+  },
+  {
+    "mcc": "3709",
+    "short_description": "super_motel",
+    "full_description": "Super 8 Motel"
+  },
+  {
+    "mcc": "3710",
+    "short_description": "ritz_carlton",
+    "full_description": "Ritz-Carlton"
+  },
+  {
+    "mcc": "3711",
+    "short_description": "flag_inns_australia",
+    "full_description": "Flag Inns (Australia)"
+  },
+  {
+    "mcc": "3712",
+    "short_description": "buffalo_bills_hotel",
+    "full_description": "Buffalo Bills Hotel and Casino"
+  },
+  {
+    "mcc": "3713",
+    "short_description": "quality_pacific_hotel",
+    "full_description": "Quality Pacific Hotel"
+  },
+  {
+    "mcc": "3714",
+    "short_description": "four_seasons_australia",
+    "full_description": "Four Seasons (Australia)"
+  },
+  {
+    "mcc": "3715",
+    "short_description": "fairfield_inn",
+    "full_description": "Fairfield Inn"
+  },
+  {
+    "mcc": "3716",
+    "short_description": "carlton_hotels",
+    "full_description": "Carlton Hotels"
+  },
+  {
+    "mcc": "3717",
+    "short_description": "city_lodge_hotels",
+    "full_description": "City Lodge Hotels"
+  },
+  {
+    "mcc": "3718",
+    "short_description": "karos_hotels",
+    "full_description": "Karos Hotels"
+  },
+  {
+    "mcc": "3719",
+    "short_description": "protea_hotels",
+    "full_description": "Protea Hotels"
+  },
+  {
+    "mcc": "3720",
+    "short_description": "southern_sun_hotels",
+    "full_description": "Southern Sun Hotels"
+  },
+  {
+    "mcc": "3721",
+    "short_description": "conrad_hotels",
+    "full_description": "Conrad Hotels"
+  },
+  {
+    "mcc": "3722",
+    "short_description": "wyndham",
+    "full_description": "Wyndham"
+  },
+  {
+    "mcc": "3723",
+    "short_description": "rica_hotels",
+    "full_description": "Rica Hotels"
+  },
+  {
+    "mcc": "3724",
+    "short_description": "inter_nor_hotels",
+    "full_description": "Inter Nor Hotels"
+  },
+  {
+    "mcc": "3725",
+    "short_description": "sea_pines_resort",
+    "full_description": "Sea Pines Resort"
+  },
+  {
+    "mcc": "3726",
+    "short_description": "rio_suites",
+    "full_description": "Rio Suites"
+  },
+  {
+    "mcc": "3727",
+    "short_description": "broadmoor_hotel",
+    "full_description": "Broadmoor Hotel"
+  },
+  {
+    "mcc": "3728",
+    "short_description": "ballys_hotel_casino",
+    "full_description": "Ballys Hotel and Casino"
+  },
+  {
+    "mcc": "3729",
+    "short_description": "john_ascuagas_nugget",
+    "full_description": "John Ascuagas Nugget"
+  },
+  {
+    "mcc": "3730",
+    "short_description": "mgm_grand_hotel",
+    "full_description": "MGM Grand Hotel"
+  },
+  {
+    "mcc": "3731",
+    "short_description": "harrah's_hotels_casinos",
+    "full_description": "Harrah's Hotels and Casinos"
+  },
+  {
+    "mcc": "3732",
+    "short_description": "opryland_hotel",
+    "full_description": "Opryland Hotel"
+  },
+  {
+    "mcc": "3733",
+    "short_description": "boca_raton_resort",
+    "full_description": "Boca Raton Resort"
+  },
+  {
+    "mcc": "3734",
+    "short_description": "harvey_bristol_hotels",
+    "full_description": "Harvey Bristol Hotels"
+  },
+  {
+    "mcc": "3735",
+    "short_description": "masters_economy_inns",
+    "full_description": "Masters Economy Inns"
+  },
+  {
+    "mcc": "3736",
+    "short_description": "colorado_belle_edgewater",
+    "full_description": "Colorado Belle Edgewater Resort"
+  },
+  {
+    "mcc": "3737",
+    "short_description": "riviera_hotel_casino",
+    "full_description": "Riviera Hotel and Casino"
+  },
+  {
+    "mcc": "3738",
+    "short_description": "tropicana_resort_casino",
+    "full_description": "Tropicana Resort and Casino"
+  },
+  {
+    "mcc": "3739",
+    "short_description": "woodside_hotels_resorts",
+    "full_description": "Woodside Hotels and Resorts"
+  },
+  {
+    "mcc": "3740",
+    "short_description": "towneplace_suites",
+    "full_description": "Towneplace Suites"
+  },
+  {
+    "mcc": "3741",
+    "short_description": "millennium_broadway_hotel",
+    "full_description": "Millennium Broadway Hotel"
+  },
+  {
+    "mcc": "3742",
+    "short_description": "club_med",
+    "full_description": "Club Med"
+  },
+  {
+    "mcc": "3743",
+    "short_description": "biltmore_hotel_suites",
+    "full_description": "Biltmore Hotel and Suites"
+  },
+  {
+    "mcc": "3744",
+    "short_description": "carefree_resorts",
+    "full_description": "Carefree Resorts"
+  },
+  {
+    "mcc": "3745",
+    "short_description": "st._regis_hotel",
+    "full_description": "St. Regis Hotel"
+  },
+  {
+    "mcc": "3746",
+    "short_description": "eliot_hotel",
+    "full_description": "The Eliot Hotel"
+  },
+  {
+    "mcc": "3747",
+    "short_description": "club_corporation_club_resorts",
+    "full_description": "Club Corporation_Club Resorts"
+  },
+  {
+    "mcc": "3748",
+    "short_description": "wellesley_inns",
+    "full_description": "Wellesley Inns"
+  },
+  {
+    "mcc": "3749",
+    "short_description": "beverly_hills_hotel",
+    "full_description": "Beverly Hills Hotel"
+  },
+  {
+    "mcc": "3750",
+    "short_description": "crowne_plaza_hotels",
+    "full_description": "Crowne Plaza Hotels"
+  },
+  {
+    "mcc": "3751",
+    "short_description": "homewood_suites",
+    "full_description": "Homewood Suites"
+  },
+  {
+    "mcc": "3752",
+    "short_description": "peabody_hotels",
+    "full_description": "Peabody Hotels"
+  },
+  {
+    "mcc": "3753",
+    "short_description": "greenbriar_resorts",
+    "full_description": "Greenbriar Resorts"
+  },
+  {
+    "mcc": "3754",
+    "short_description": "amelia_island_plantation",
+    "full_description": "Amelia Island Plantation"
+  },
+  {
+    "mcc": "3755",
+    "short_description": "homestead",
+    "full_description": "Homestead"
+  },
+  {
+    "mcc": "3757",
+    "short_description": "canyon_ranch",
+    "full_description": "Canyon Ranch"
+  },
+  {
+    "mcc": "3758",
+    "short_description": "kahala_mandarin_oriental",
+    "full_description": "Kahala Mandarin Oriental Hotel"
+  },
+  {
+    "mcc": "3759",
+    "short_description": "orchid_mauna_lai",
+    "full_description": "Orchid At Mauna Lai"
+  },
+  {
+    "mcc": "3760",
+    "short_description": "halekulani_hotel_waikiki_parc",
+    "full_description": "Halekulani Hotel_Waikiki Parc"
+  },
+  {
+    "mcc": "3761",
+    "short_description": "primadonna_hotel_casino",
+    "full_description": "Primadonna Hotel and Casino"
+  },
+  {
+    "mcc": "3762",
+    "short_description": "whiskey_pete's_hotel",
+    "full_description": "Whiskey Pete's Hotel and Casino"
+  },
+  {
+    "mcc": "3763",
+    "short_description": "chateau_elan_winery",
+    "full_description": "Chateau Elan Winery and Resort"
+  },
+  {
+    "mcc": "3764",
+    "short_description": "beau_rivage_hotel",
+    "full_description": "Beau Rivage Hotel and Casino"
+  },
+  {
+    "mcc": "3765",
+    "short_description": "bellagio",
+    "full_description": "Bellagio"
+  },
+  {
+    "mcc": "3766",
+    "short_description": "fremont_hotel_casino",
+    "full_description": "Fremont Hotel and Casino"
+  },
+  {
+    "mcc": "3767",
+    "short_description": "main_street_station",
+    "full_description": "Main Street Station Hotel and Casino"
+  },
+  {
+    "mcc": "3768",
+    "short_description": "silver_star_hotel",
+    "full_description": "Silver Star Hotel and Casino"
+  },
+  {
+    "mcc": "3769",
+    "short_description": "stratosphere_hotel_casino",
+    "full_description": "Stratosphere Hotel and Casino"
+  },
+  {
+    "mcc": "3770",
+    "short_description": "springhill_suites",
+    "full_description": "Springhill Suites"
+  },
+  {
+    "mcc": "3771",
+    "short_description": "caesars_hotel_casino",
+    "full_description": "Caesars Hotel and Casino"
+  },
+  {
+    "mcc": "3772",
+    "short_description": "nemacolin_woodlands",
+    "full_description": "Nemacolin Woodlands"
+  },
+  {
+    "mcc": "3773",
+    "short_description": "venetian_resort_hotel",
+    "full_description": "Venetian Resort Hotel and Casino"
+  },
+  {
+    "mcc": "3774",
+    "short_description": "new_york_new",
+    "full_description": "New York-New York Hotel and Casino"
+  },
+  {
+    "mcc": "3775",
+    "short_description": "sands_resort",
+    "full_description": "Sands Resort"
+  },
+  {
+    "mcc": "3776",
+    "short_description": "nevele_grande_resort",
+    "full_description": "Nevele Grande Resort and Country Club"
+  },
+  {
+    "mcc": "3777",
+    "short_description": "mandalay_bay_resort",
+    "full_description": "Mandalay Bay Resort"
+  },
+  {
+    "mcc": "3778",
+    "short_description": "four_points_hotels",
+    "full_description": "Four Points Hotels"
+  },
+  {
+    "mcc": "3779",
+    "short_description": "hotels",
+    "full_description": "W Hotels"
+  },
+  {
+    "mcc": "3780",
+    "short_description": "disneyland_resorts",
+    "full_description": "Disneyland Resorts"
+  },
+  {
+    "mcc": "3781",
+    "short_description": "patricia_grand_resort",
+    "full_description": "Patricia Grand Resort Hotels"
+  },
+  {
+    "mcc": "3782",
+    "short_description": "rosen_hotel_resorts",
+    "full_description": "Rosen Hotel and Resorts"
+  },
+  {
+    "mcc": "3783",
+    "short_description": "town_country_resort",
+    "full_description": "Town and Country Resort and Convention Center"
+  },
+  {
+    "mcc": "3784",
+    "short_description": "first_hospitality_hotels",
+    "full_description": "First Hospitality Hotels"
+  },
+  {
+    "mcc": "3785",
+    "short_description": "outrigger_hotels_resorts",
+    "full_description": "Outrigger Hotels and Resorts"
+  },
+  {
+    "mcc": "3786",
+    "short_description": "ohana_hotels_hawaii",
+    "full_description": "Ohana Hotels of Hawaii"
+  },
+  {
+    "mcc": "3787",
+    "short_description": "caribe_royal_resort",
+    "full_description": "Caribe Royal Resort Suite and Villas"
+  },
+  {
+    "mcc": "3788",
+    "short_description": "ala_moana_hotel",
+    "full_description": "Ala Moana Hotel"
+  },
+  {
+    "mcc": "3789",
+    "short_description": "smugglers_notch_resort",
+    "full_description": "Smugglers Notch Resort"
+  },
+  {
+    "mcc": "3790",
+    "short_description": "raffles_hotels",
+    "full_description": "Raffles Hotels"
+  },
+  {
+    "mcc": "3791",
+    "short_description": "staybridge_suites",
+    "full_description": "Staybridge Suites"
+  },
+  {
+    "mcc": "3792",
+    "short_description": "claridge_casino_hotel",
+    "full_description": "Claridge Casino Hotel"
+  },
+  {
+    "mcc": "3793",
+    "short_description": "flamingo_hotels",
+    "full_description": "The Flamingo Hotels"
+  },
+  {
+    "mcc": "3794",
+    "short_description": "grand_casino_hotels",
+    "full_description": "Grand Casino Hotels"
+  },
+  {
+    "mcc": "3795",
+    "short_description": "paris_las_vegas",
+    "full_description": "Paris Las Vegas Hotel"
+  },
+  {
+    "mcc": "3796",
+    "short_description": "peppermill_hotel_casino",
+    "full_description": "Peppermill Hotel Casino"
+  },
+  {
+    "mcc": "3797",
+    "short_description": "atlantic_city_hilton",
+    "full_description": "Atlantic City Hilton"
+  },
+  {
+    "mcc": "3798",
+    "short_description": "embassy_vacation_resort",
+    "full_description": "Embassy Vacation Resort"
+  },
+  {
+    "mcc": "3799",
+    "short_description": "hale_koa_hotel",
+    "full_description": "Hale Koa Hotel"
+  },
+  {
+    "mcc": "3800",
+    "short_description": "homestead_suites",
+    "full_description": "Homestead Suites"
+  },
+  {
+    "mcc": "3801",
+    "short_description": "wilderness_hotel_resort",
+    "full_description": "Wilderness Hotel and Resort"
+  },
+  {
+    "mcc": "3802",
+    "short_description": "palace_hotel",
+    "full_description": "The Palace Hotel"
+  },
+  {
+    "mcc": "3803",
+    "short_description": "wigwam_golf_resort",
+    "full_description": "The Wigwam Golf Resort and Spa"
+  },
+  {
+    "mcc": "3804",
+    "short_description": "diplomat_country_club",
+    "full_description": "The Diplomat Country Club and Spa"
+  },
+  {
+    "mcc": "3805",
+    "short_description": "atlantic",
+    "full_description": "The Atlantic"
+  },
+  {
+    "mcc": "3806",
+    "short_description": "princeville_resort",
+    "full_description": "Princeville Resort"
+  },
+  {
+    "mcc": "3807",
+    "short_description": "element",
+    "full_description": "Element"
+  },
+  {
+    "mcc": "3808",
+    "short_description": "lxr_luxury_resorts",
+    "full_description": "LXR (Luxury Resorts)"
+  },
+  {
+    "mcc": "3809",
+    "short_description": "settle_inn",
+    "full_description": "Settle Inn"
+  },
+  {
+    "mcc": "3810",
+    "short_description": "costa_resort",
+    "full_description": "La Costa Resort"
+  },
+  {
+    "mcc": "3811",
+    "short_description": "premier_travel_inns",
+    "full_description": "Premier Travel Inns"
+  },
+  {
+    "mcc": "3812",
+    "short_description": "hyatt_place",
+    "full_description": "Hyatt Place"
+  },
+  {
+    "mcc": "3813",
+    "short_description": "hotel_indigo",
+    "full_description": "Hotel Indigo"
+  },
+  {
+    "mcc": "3814",
+    "short_description": "roosevelt_hotel",
+    "full_description": "The Roosevelt Hotel NY"
+  },
+  {
+    "mcc": "3815",
+    "short_description": "nickelodeon_family_suites",
+    "full_description": "Nickelodeon Family Suites by Holiday Inn"
+  },
+  {
+    "mcc": "3816",
+    "short_description": "home2suites",
+    "full_description": "Home2Suites"
+  },
+  {
+    "mcc": "3817",
+    "short_description": "affinia",
+    "full_description": "Affinia"
+  },
+  {
+    "mcc": "3818",
+    "short_description": "mainstay_suites",
+    "full_description": "Mainstay Suites"
+  },
+  {
+    "mcc": "3819",
+    "short_description": "oxford_suites",
+    "full_description": "Oxford Suites"
+  },
+  {
+    "mcc": "3820",
+    "short_description": "jumeirah_essex_house",
+    "full_description": "Jumeirah Essex House"
+  },
+  {
+    "mcc": "3821",
+    "short_description": "caribe_royal",
+    "full_description": "Caribe Royal"
+  },
+  {
+    "mcc": "3822",
+    "short_description": "crossland",
+    "full_description": "Crossland"
+  },
+  {
+    "mcc": "3823",
+    "short_description": "grand_sierra_resort",
+    "full_description": "Grand Sierra Resort"
+  },
+  {
+    "mcc": "3824",
+    "short_description": "aria",
+    "full_description": "Aria"
+  },
+  {
+    "mcc": "3825",
+    "short_description": "vdara",
+    "full_description": "Vdara"
+  },
+  {
+    "mcc": "3826",
+    "short_description": "autograph",
+    "full_description": "Autograph"
+  },
+  {
+    "mcc": "3827",
+    "short_description": "galt_house",
+    "full_description": "Galt House"
+  },
+  {
+    "mcc": "3828",
+    "short_description": "cosmopolitan_las_vegas",
+    "full_description": "Cosmopolitan of Las Vegas"
+  },
+  {
+    "mcc": "3829",
+    "short_description": "country_inn_carlson",
+    "full_description": "Country Inn By Carlson"
+  },
+  {
+    "mcc": "3830",
+    "short_description": "park_plaza_hotel",
+    "full_description": "Park Plaza Hotel"
+  },
+  {
+    "mcc": "3831",
+    "short_description": "waldorf",
+    "full_description": "Waldorf"
+  }
+]
